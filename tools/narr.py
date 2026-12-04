@@ -2,6 +2,7 @@
 """Production pipeline for Coast's narration library.
 
     narr.py render  <id> (--text "..." | --file script.txt) [--model M] [--stability S] [--similarity S] [--style S] [--speed S]
+                         [--prev "..."] [--next "..."] [--pause SECONDS]
     narr.py propose <id> --trigger T [--night yes|no] [--hours FROM TO] [--min-play MIN] [--after ID ...]
                          [--priority N] [--repeat] [--again MIN] [--note "..."]
     narr.py show    [<id>]          a staged narration, or all of them
@@ -10,6 +11,14 @@
     narr.py list                    the narrations in the library
     narr.py retract <id>            removes a narration from the library and pushes
     narr.py check                   validates the library and compares it with what GitHub Pages serves
+
+Directions for the voice: with the model eleven_v3, audio tags in square brackets in the script, such as [reflective] or
+[storytelling], direct the delivery and are left out of the captions. With eleven_multilingual_v2, --prev and --next give
+text to be taken as coming before and after the script (not spoken), so that it is read as part of a longer passage.
+
+--pause (default PAUSE) sets the silence between sentences: after rendering, silence is let into the recording at the
+quietest point between each sentence and the next, enough to make the gap that long, and the captions are moved to
+match. --pause 0 leaves the recording as ElevenLabs gave it.
 
 A narration is rendered into staging/<id>/ (not tracked by git): clip.mp3, render.json (ElevenLabs' answer, without the
 audio) and entry.json (the text, the caption cues and the proposal). Nothing is published until deploy.
@@ -24,7 +33,8 @@ INDEX = os.path.join(ROOT, 'narrations.json')
 TRIGGERS = os.path.join(ROOT, 'triggers.json')
 PUBLIC = 'https://invertedworld.github.io/coast-narration/'
 VOICE = 'fjnwTZkKtQOJaYzGLa6n'
-MODEL = 'eleven_multilingual_v2'
+MODEL = 'eleven_v3'
+PAUSE = 1.6        # seconds of silence between sentences
 LUFS = -18          # loudness every clip is normalised to, so that one narration is not louder than another
 ID_RE = re.compile(r'^[a-z0-9][a-z0-9-]{1,47}$')
 
@@ -102,12 +112,23 @@ def phrases(text, longest=100):
     return out
 
 
+TAG_RE = re.compile(r'\[[^\]]*\]\s*')
+
+
+def untag(t):
+    return re.sub(r'\s+', ' ', TAG_RE.sub('', t)).strip()
+
+
 def cues_from(text, al, duration):
     chars, st, en = al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']
     exact = ''.join(chars) == text
     cues = []
     for a, b in phrases(text):
-        seg = text[a:b].strip()
+        while a < b and TAG_RE.match(text, a):   # a phrase is timed from its first spoken character
+            a = TAG_RE.match(text, a).end()
+        seg = untag(text[a:b])
+        if not seg:
+            continue
         if exact:
             t0, t1 = st[a], en[b - 1]
         else:   # the alignment does not match the text character for character: spread the time by length
@@ -121,23 +142,57 @@ def audio_seconds(p):
     return round(float(r.stdout.strip()), 2)
 
 
-def normalise(p):
+def normalise(p, dst):
     """Two-pass EBU R128 loudness normalisation to LUFS, keeping the timing of the samples unchanged."""
     if not shutil.which('ffmpeg'):
-        print('narr: ffmpeg not found; the clip is left at the level ElevenLabs gave it')
-        return None
+        die('ffmpeg is needed')
     f = f'loudnorm=I={LUFS}:TP=-1.5:LRA=11'
     r = subprocess.run(['ffmpeg', '-hide_banner', '-i', p, '-af', f + ':print_format=json', '-f', 'null', '-'], capture_output=True, text=True)
     m = re.search(r'\{[^{}]*"input_i"[^{}]*\}', r.stderr)
     if not m:
-        return None
+        die('ffmpeg did not measure the loudness')
     s = json.loads(m.group(0))
     f2 = (f + f":measured_I={s['input_i']}:measured_TP={s['input_tp']}:measured_LRA={s['input_lra']}"
           f":measured_thresh={s['input_thresh']}:offset={s['target_offset']}:linear=true")
-    tmp = p + '.norm.mp3'
-    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', p, '-af', f2, '-ar', '44100', '-ac', '1', '-b:a', '128k', tmp], check=True)
-    os.replace(tmp, p)
+    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', p, '-af', f2, '-ar', '44100', '-ac', '1', '-b:a', '128k', dst], check=True)
     return float(s['input_i'])
+
+
+SENT_END = re.compile(r'[.?!…]+["”’)\]]*$')
+
+
+def pause_sentences(src, dst, cues, pause):
+    """Decodes src to 16-bit mono at 44.1 kHz and writes it to dst (WAV) with silence let in between sentences, at the
+    quietest 10 ms within the gap the voice left, so that each gap lasts at least `pause` seconds. Moves the cues to
+    match, and returns the seconds added."""
+    import array, wave
+    SR = 44100
+    pcm = subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-i', src, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'],
+                         capture_output=True, check=True).stdout
+    x = array.array('h'); x.frombytes(pcm)
+    cuts = []   # (sample, samples of silence)
+    for i in range(len(cues) - 1):
+        a, b = cues[i], cues[i + 1]
+        if not SENT_END.search(a['text']) or pause <= 0:
+            continue
+        add = pause - (b['t'] - a['e'])
+        if add <= 0.01:
+            continue
+        s0, s1, w = int(a['e'] * SR), int(b['t'] * SR), SR // 100
+        best = (s0 + s1) // 2
+        if s1 - s0 > w:
+            best = min(range(s0, s1 - w, w // 2), key=lambda k: sum(abs(v) for v in x[k:k + w])) + w // 2
+        cuts.append((best, int(add * SR), i))
+    out, prev, shift = array.array('h'), 0, 0.0
+    for at, n, i in cuts:
+        out.extend(x[prev:at]); out.extend(array.array('h', bytes(2 * n))); prev = at
+        shift += n / SR
+        for c in cues[i + 1:]:
+            c['t'] = round(c['t'] + n / SR, 2); c['e'] = round(c['e'] + n / SR, 2)
+    out.extend(x[prev:])
+    with wave.open(dst, 'wb') as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(out.tobytes())
+    return shift
 
 
 # ---------------------------------------------------------------------------------------------------------- commands
@@ -157,27 +212,41 @@ def cmd_render(a):
     os.makedirs(d, exist_ok=True)
     vs = {k: v for k, v in (('stability', a.stability), ('similarity_boost', a.similarity), ('style', a.style), ('speed', a.speed)) if v is not None}
     body = {'text': text, 'model_id': a.model}
+    if a.prev:
+        body['previous_text'] = a.prev
+    if a.next:
+        body['next_text'] = a.next
     if vs:
         body['voice_settings'] = vs
     print(f'narr: rendering {a.id} ({len(text)} characters) with voice {VOICE}, model {a.model}')
     r = eleven(f'/v1/text-to-speech/{VOICE}/with-timestamps?output_format=mp3_44100_128', body)
-    clip = os.path.join(d, 'clip.mp3')
-    with open(clip, 'wb') as f:
+    clip, raw, wav = (os.path.join(d, f) for f in ('clip.mp3', 'raw.mp3', 'paused.wav'))
+    with open(raw, 'wb') as f:
         f.write(base64.b64decode(r['audio_base64']))
-    loud = normalise(clip)
-    dur = audio_seconds(clip)
     al = r.get('alignment') or r.get('normalized_alignment')
-    cues, exact = cues_from(text, al, dur)
+    cues, exact = cues_from(text, al, audio_seconds(raw))
+    added = pause_sentences(raw, wav, cues, a.pause)
+    loud = normalise(wav, clip)
+    os.remove(wav)
+    dur = audio_seconds(clip)
+    # a copy under the narration's name in staging/review/, to be listened to in Finder (the clips are all clip.mp3)
+    rv = os.path.join(STAGE, 'review'); os.makedirs(rv, exist_ok=True)
+    for f in os.listdir(rv):
+        if f == a.id + '.mp3' or f.startswith(a.id + ' ('):
+            os.remove(os.path.join(rv, f))
+    shutil.copyfile(clip, os.path.join(rv, a.id + '.mp3'))
     save(os.path.join(d, 'render.json'), {k: v for k, v in r.items() if k != 'audio_base64'})
     old = load(os.path.join(d, 'entry.json'), {})
-    e = {'id': a.id, 'text': text, 'duration': dur, 'cues': cues,
-         'voice': VOICE, 'model': a.model, 'settings': vs,
+    e = {'id': a.id, 'text': untag(text), 'duration': dur, 'cues': cues,
+         'voice': VOICE, 'model': a.model, 'settings': vs, 'pause': a.pause,
+         **({'script': text} if text != untag(text) else {}),
+         **({'context': {k: v for k, v in (('prev', a.prev), ('next', a.next)) if v}} if a.prev or a.next else {}),
          'rendered': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
     for k in ('trigger', 'when', 'priority', 'once', 'again', 'note'):   # a re-render keeps its proposal
         if k in old:
             e[k] = old[k]
     save(os.path.join(d, 'entry.json'), e)
-    print(f'narr: {clip}: {dur} s' + (f', normalised from {loud:.1f} to {LUFS} LUFS' if loud is not None else ''))
+    print(f'narr: {clip}: {dur} s, of which {added:.2f} s is silence let in between sentences; normalised from {loud:.1f} to {LUFS} LUFS')
     if not exact:
         print('narr: the alignment did not match the script exactly; the captions are timed by length')
     for c in cues:
@@ -227,7 +296,7 @@ def show(e):
 
 
 def cmd_show(a):
-    ids = [a.id] if a.id else sorted(x for x in os.listdir(STAGE) if os.path.exists(os.path.join(STAGE, x, 'entry.json'))) if os.path.isdir(STAGE) else []
+    ids = [a.id] if a.id else sorted(x for x in os.listdir(STAGE) if x != 'review' and os.path.exists(os.path.join(STAGE, x, 'entry.json'))) if os.path.isdir(STAGE) else []
     if not ids:
         print('narr: nothing is staged')
     for i in ids:
@@ -281,12 +350,15 @@ def cmd_deploy(a):
         staged.append(e)
     for e in staged:
         shutil.copyfile(os.path.join(stage_dir(e['id']), 'clip.mp3'), os.path.join(ROOT, 'clips', e['id'] + '.mp3'))
-        n = {k: e[k] for k in ('id', 'trigger', 'text', 'duration', 'cues', 'priority', 'once', 'when', 'again', 'note', 'voice', 'model', 'rendered') if k in e}
+        n = {k: e[k] for k in ('id', 'trigger', 'text', 'duration', 'cues', 'priority', 'once', 'when', 'again', 'note', 'voice', 'model', 'settings', 'pause', 'script', 'context', 'rendered') if k in e}
         n['file'] = 'clips/' + e['id'] + '.mp3'
         lib['narrations'] = [x for x in lib['narrations'] if x['id'] != e['id']] + [n]
     publish(lib, 'Deploy ' + ', '.join(a.ids))
     for e in staged:   # what is deployed leaves staging; the library holds it now
         shutil.rmtree(stage_dir(e['id']))
+        r = os.path.join(STAGE, 'review', e['id'] + '.mp3')
+        if os.path.exists(r):
+            os.remove(r)
 
 
 def cmd_list(a):
@@ -334,6 +406,7 @@ def main():
     r = s.add_parser('render'); r.add_argument('id'); g = r.add_mutually_exclusive_group(required=True)
     g.add_argument('--text'); g.add_argument('--file')
     r.add_argument('--model', default=MODEL)
+    r.add_argument('--prev'); r.add_argument('--next'); r.add_argument('--pause', type=float, default=PAUSE)
     for k in ('stability', 'similarity', 'style', 'speed'):
         r.add_argument('--' + k, type=float)
     r = s.add_parser('propose'); r.add_argument('id'); r.add_argument('--trigger', required=True)
