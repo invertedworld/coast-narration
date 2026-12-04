@@ -4,7 +4,7 @@
     narr.py render  <id> (--text "..." | --file script.txt) [--model M] [--stability S] [--similarity S] [--style S] [--speed S]
                          [--prev "..."] [--next "..."] [--pause SECONDS]
     narr.py propose <id> --trigger T [--night yes|no] [--hours FROM TO] [--min-play MIN] [--after ID ...]
-                         [--priority N] [--repeat] [--again MIN] [--note "..."]
+                         [--priority N] [--repeat] [--again MIN] [--wait "moved, 2s"] [--within S] [--note "..."]
     narr.py show    [<id>]          a staged narration, or all of them
     narr.py play    <id>            plays a staged clip on this Mac
     narr.py deploy  <id> [...]      copies approved clips into the library, updates narrations.json, commits and pushes
@@ -270,6 +270,11 @@ def cmd_propose(a):
     if a.after:
         when['after'] = a.after
     e.update(trigger=a.trigger, when=when, priority=a.priority, once=not a.repeat)
+    e.pop('wait', None); e.pop('within', None)
+    if a.wait:
+        e['wait'] = parse_wait(a.wait, T, load(TRIGGERS).get('wait', {}).get('conditions', {}))
+    if a.within:
+        e['within'] = a.within
     e.pop('again', None)
     if a.repeat:
         e['again'] = a.again
@@ -279,6 +284,30 @@ def cmd_propose(a):
     show(e)
 
 
+def parse_wait(w, T, C):
+    """'moved, 2s' or 'see-cat then 1.5s' or 'still for 3s, 2s': steps separated by commas or 'then'; each a condition,
+    trigger or moment (optionally 'for Ns'), or a delay 'Ns'. A delay following a condition joins its step."""
+    steps = []
+    for tok in re.split(r'\s*(?:,|\bthen\b)\s*', w.strip()):
+        if not tok:
+            continue
+        m = re.fullmatch(r'(\d+(?:\.\d+)?)\s*s', tok)
+        if m:
+            if steps and 'delay' not in steps[-1]:
+                steps[-1]['delay'] = float(m.group(1))
+            else:
+                steps.append({'delay': float(m.group(1))})
+            continue
+        m = re.fullmatch(r'([a-z-]+)(?:\s+for\s+(\d+(?:\.\d+)?)\s*s)?', tok)
+        if not m or (m.group(1) not in T and m.group(1) not in C):
+            die(f'"{tok}" in the wait is neither a delay (as 2s) nor a condition or trigger; conditions: ' + ', '.join(C))
+        st = {'until': m.group(1)}
+        if m.group(2):
+            st['for'] = float(m.group(2))
+        steps.append(st)
+    return steps
+
+
 def show(e):
     print(f'{e["id"]}  ({e["duration"]} s, {e["model"]})')
     print(f'  "{e["text"]}"')
@@ -286,7 +315,8 @@ def show(e):
         w = e.get('when') or {}
         print(f'  trigger: {e["trigger"]}   priority: {e.get("priority", 0)}   '
               + ('once only' if e.get('once', True) else f'may repeat after {e.get("again", 60)} min')
-              + ('   when: ' + json.dumps(w) if w else ''))
+              + ('   when: ' + json.dumps(w) if w else '')
+              + ('   wait: ' + json.dumps(e['wait']) if e.get('wait') else ''))
         if e.get('note'):
             print(f'  note: {e["note"]}')
     else:
@@ -350,7 +380,7 @@ def cmd_deploy(a):
         staged.append(e)
     for e in staged:
         shutil.copyfile(os.path.join(stage_dir(e['id']), 'clip.mp3'), os.path.join(ROOT, 'clips', e['id'] + '.mp3'))
-        n = {k: e[k] for k in ('id', 'trigger', 'text', 'duration', 'cues', 'priority', 'once', 'when', 'again', 'note', 'voice', 'model', 'settings', 'pause', 'script', 'context', 'rendered') if k in e}
+        n = {k: e[k] for k in ('id', 'trigger', 'text', 'duration', 'cues', 'priority', 'once', 'when', 'again', 'wait', 'within', 'note', 'voice', 'model', 'settings', 'pause', 'script', 'context', 'rendered') if k in e}
         n['file'] = 'clips/' + e['id'] + '.mp3'
         lib['narrations'] = [x for x in lib['narrations'] if x['id'] != e['id']] + [n]
     publish(lib, 'Deploy ' + ', '.join(a.ids))
@@ -413,6 +443,7 @@ def main():
     r.add_argument('--night', choices=['yes', 'no']); r.add_argument('--hours', nargs=2, type=float, metavar=('FROM', 'TO'))
     r.add_argument('--min-play', type=float); r.add_argument('--after', nargs='+')
     r.add_argument('--priority', type=int, default=0); r.add_argument('--repeat', action='store_true'); r.add_argument('--again', type=float, default=60)
+    r.add_argument('--wait'); r.add_argument('--within', type=float)
     r.add_argument('--note')
     r = s.add_parser('show'); r.add_argument('id', nargs='?')
     r = s.add_parser('play'); r.add_argument('id')

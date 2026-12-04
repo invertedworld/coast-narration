@@ -1,5 +1,5 @@
 {
-  "about": "The places and situations in Coast at which a narration may be played. Each narration names one trigger. The game holds these definitions in index.html (NARR_TRIGGERS); this file must be kept in step with them. 'hold' is the number of seconds the situation must last before a narration is chosen for it.",
+  "about": "The places and situations in Coast at which a narration may be played. Each narration names one trigger. The game holds these definitions in index.html (NARR_TRIGGERS); this file must be kept in step with them. 'hold' is the number of seconds the situation must last before a narration is chosen for it. Triggers marked moment are instants (a sight, an entry, a departure, an action, a sound): they hold for 6 seconds after they happen.",
   "triggers": {
     "arrive": {
       "hold": 0,
@@ -100,6 +100,179 @@
     "dawn": {
       "hold": 10,
       "desc": "Out of doors between 05:30 and 07:00 on the island's clock, as the sun rises."
+    },
+    "valley": {
+      "hold": 6,
+      "desc": "On the floor of a circular valley (a basin with steep walls all round), on foot or riding the train through it."
+    },
+    "citadel": {
+      "hold": 4,
+      "desc": "On foot within a citadel's walls, or outside them within 30 m: a hill town enclosed by a high wall."
+    },
+    "see-cat": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A cat comes into view within 15 m, not hidden by a wall or the ground."
+    },
+    "see-person": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A person comes into view within 12 m."
+    },
+    "see-whale": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A whale at the surface comes into view within 300 m."
+    },
+    "see-dolphin": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A dolphin at the surface comes into view within 120 m."
+    },
+    "see-ferry": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A ferry the player is not aboard comes into view within 600 m."
+    },
+    "see-train": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The passenger train comes into view within 400 m, the player not aboard it."
+    },
+    "see-citadel": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A citadel's wall comes into view within 250 m."
+    },
+    "see-lighthouse": {
+      "hold": 0,
+      "moment": true,
+      "desc": "At night, a lighthouse's lantern comes into view between 300 m and 3 km away."
+    },
+    "enter-house": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player goes into a house or other building, other than a church or the gallery."
+    },
+    "enter-church": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player goes into a church."
+    },
+    "enter-gallery": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player goes into the picture gallery."
+    },
+    "board-train": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player boards the passenger train (any of its views)."
+    },
+    "board-ferry": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player boards a ferry."
+    },
+    "train-departs": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The passenger train, with the player aboard, starts from a station."
+    },
+    "train-arrives": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The passenger train, with the player aboard, begins to slow as it pulls into a station."
+    },
+    "train-tunnel": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The passenger train, with the player aboard, enters a tunnel."
+    },
+    "ferry-departs": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The ferry the player is aboard leaves its quay."
+    },
+    "ferry-arrives": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The ferry the player is aboard comes within 160 m of its next stop."
+    },
+    "telescope": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player raises the telescope."
+    },
+    "camp": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player pitches camp."
+    },
+    "sit": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player sits down."
+    },
+    "photo": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player takes a picture."
+    },
+    "fly": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player takes flight."
+    },
+    "swim": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player goes into the water to swim."
+    },
+    "dive": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player dives below the surface."
+    },
+    "sail": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The player takes the helm of a dinghy."
+    },
+    "hear-ship-horn": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A ship's horn sounds 150 m or more away."
+    },
+    "hear-bells": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A church bell or a clock bell is heard."
+    },
+    "hear-train-horn": {
+      "hold": 0,
+      "moment": true,
+      "desc": "The train's horn sounds 40 m or more away."
+    },
+    "hear-whale": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A whale breaching or singing is heard."
+    },
+    "hear-owl": {
+      "hold": 0,
+      "moment": true,
+      "desc": "An owl is heard."
+    },
+    "hear-cat": {
+      "hold": 0,
+      "moment": true,
+      "desc": "A cat mews nearby."
+    },
+    "hear-gulls": {
+      "hold": 0,
+      "moment": true,
+      "desc": "Gulls are heard."
     }
   },
   "when": {
@@ -107,5 +280,14 @@
     "hours": "[from, to] on the island's 24-hour clock; may wrap past midnight, as [22, 4].",
     "minPlayMinutes": "Only after the player has been in the world for at least this many minutes in all sessions together.",
     "after": "A list of narration ids, each of which must already have been heard."
+  },
+  "wait": {
+    "about": "A narration may wait, once chosen, for further conditions before it is spoken: a list of steps taken in turn, each with 'until' (a condition, a trigger or a moment; for a sight, it is enough that the thing is in view), 'for' (seconds the condition must hold) and 'delay' (seconds then waited). 'within' on the narration (default 120 s) limits the whole wait; it is also given up if its trigger has not held for 10 s.",
+    "conditions": {
+      "sound": "The sound is running.",
+      "moved": "The player has moved 2 m from where the step began.",
+      "still": "The player is not moving (use with for).",
+      "looked": "The view has turned 30 degrees from where it was when the step began."
+    }
   }
 }
