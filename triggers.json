@@ -1,36 +1,111 @@
 {
   "about": "The places and situations in Coast at which a narration may be played. Each narration names one trigger. The game holds these definitions in index.html (NARR_TRIGGERS); this file must be kept in step with them. 'hold' is the number of seconds the situation must last before a narration is chosen for it.",
   "triggers": {
-    "arrive":          {"hold": 0,  "desc": "The first minute after the world is first built in a session, while the player stands at the place of arrival on an island."},
-    "piazza":          {"hold": 4,  "desc": "On foot in a village square, with its benches, fountains and cafés."},
-    "church":          {"hold": 4,  "desc": "On foot outdoors in the block of a village church, in its square or before its door."},
-    "church-inside":   {"hold": 3,  "desc": "Inside a church."},
-    "gallery-inside":  {"hold": 3,  "desc": "Inside the picture gallery."},
-    "house-inside":    {"hold": 4,  "desc": "Inside a house or other building, other than a church or the gallery."},
-    "quarter":         {"hold": 8,  "desc": "On foot in the streets and alleys of a village, away from its squares."},
-    "countryside":     {"hold": 10, "desc": "On foot among olive groves, orchards, fields or rocky farmland outside the villages."},
-    "wild":            {"hold": 10, "desc": "On foot in wild, uncultivated country or on a mountain."},
-    "shore":           {"hold": 6,  "desc": "On foot along the coast outside the villages, near the water's edge."},
-    "beach":           {"hold": 6,  "desc": "On foot within 15 m of a sandy beach's surf."},
-    "harbour":         {"hold": 6,  "desc": "On foot on a harbour's quays or mole."},
-    "isle":            {"hold": 8,  "desc": "On foot on a small offshore island with no village."},
-    "tunnel":          {"hold": 3,  "desc": "In a railway tunnel, on foot or aboard a train."},
-    "cave":            {"hold": 3,  "desc": "On foot in a sea cave of a cove."},
-    "campfire":        {"hold": 6,  "desc": "Within 6 m of a burning camp fire."},
-    "train-coach":     {"hold": 8,  "desc": "Riding the passenger train in a coach, at a window seat or walking through."},
-    "train-cab":       {"hold": 8,  "desc": "In the cab of a locomotive."},
-    "ferry":           {"hold": 8,  "desc": "Aboard a ferry, on deck, in the saloon or at the stern."},
-    "ferry-wheelhouse":{"hold": 5,  "desc": "In the wheelhouse of a ferry."},
-    "dinghy":          {"hold": 10, "desc": "Sailing a dinghy."},
-    "swimming":        {"hold": 6,  "desc": "Swimming at the surface of the sea."},
-    "underwater":      {"hold": 2,  "desc": "With the eyes under the water while swimming."},
-    "night":           {"hold": 20, "desc": "Out of doors when night has fully fallen, wherever the player is and however travelling."},
-    "dawn":            {"hold": 10, "desc": "Out of doors between 05:30 and 07:00 on the island's clock, as the sun rises."}
+    "arrive": {
+      "hold": 0,
+      "desc": "The first minute after the world is first built in a session, while the player stands at the place of arrival on an island."
+    },
+    "piazza": {
+      "hold": 4,
+      "desc": "On foot in a village square, with its benches, fountains and cafés."
+    },
+    "church": {
+      "hold": 4,
+      "desc": "On foot outdoors in the block of a village church, in its square or before its door."
+    },
+    "church-inside": {
+      "hold": 3,
+      "desc": "Inside a church."
+    },
+    "gallery-inside": {
+      "hold": 3,
+      "desc": "Inside the picture gallery."
+    },
+    "house-inside": {
+      "hold": 4,
+      "desc": "Inside a house or other building, other than a church or the gallery."
+    },
+    "quarter": {
+      "hold": 8,
+      "desc": "On foot in the streets and alleys of a village, away from its squares."
+    },
+    "countryside": {
+      "hold": 10,
+      "desc": "On foot among olive groves, orchards, fields or rocky farmland outside the villages."
+    },
+    "wild": {
+      "hold": 10,
+      "desc": "On foot in wild, uncultivated country or on a mountain."
+    },
+    "shore": {
+      "hold": 6,
+      "desc": "On foot along the coast outside the villages, near the water's edge."
+    },
+    "beach": {
+      "hold": 6,
+      "desc": "On foot within 15 m of a sandy beach's surf."
+    },
+    "harbour": {
+      "hold": 6,
+      "desc": "On foot on a harbour's quays or mole."
+    },
+    "isle": {
+      "hold": 8,
+      "desc": "On foot on a small offshore island with no village."
+    },
+    "tunnel": {
+      "hold": 3,
+      "desc": "In a railway tunnel, on foot or aboard a train."
+    },
+    "cave": {
+      "hold": 3,
+      "desc": "On foot in a sea cave of a cove."
+    },
+    "campfire": {
+      "hold": 6,
+      "desc": "Within 6 m of a burning camp fire."
+    },
+    "train-coach": {
+      "hold": 8,
+      "desc": "Riding the passenger train in a coach, at a window seat or walking through."
+    },
+    "train-cab": {
+      "hold": 8,
+      "desc": "In the cab of a locomotive (not the forward view from the track ahead of it)."
+    },
+    "ferry": {
+      "hold": 8,
+      "desc": "Aboard a ferry, on deck, in the saloon or at the stern."
+    },
+    "ferry-wheelhouse": {
+      "hold": 5,
+      "desc": "In the wheelhouse of a ferry."
+    },
+    "dinghy": {
+      "hold": 10,
+      "desc": "Sailing a dinghy."
+    },
+    "swimming": {
+      "hold": 6,
+      "desc": "Swimming at the surface of the sea."
+    },
+    "underwater": {
+      "hold": 2,
+      "desc": "With the eyes under the water while swimming."
+    },
+    "night": {
+      "hold": 20,
+      "desc": "Out of doors when night has fully fallen, wherever the player is and however travelling."
+    },
+    "dawn": {
+      "hold": 10,
+      "desc": "Out of doors between 05:30 and 07:00 on the island's clock, as the sun rises."
+    }
   },
   "when": {
-    "night":          "true: only at night; false: only by day (night counted when the sky is more than half dark).",
-    "hours":          "[from, to] on the island's 24-hour clock; may wrap past midnight, as [22, 4].",
+    "night": "true: only at night; false: only by day (night counted when the sky is more than half dark).",
+    "hours": "[from, to] on the island's 24-hour clock; may wrap past midnight, as [22, 4].",
     "minPlayMinutes": "Only after the player has been in the world for at least this many minutes in all sessions together.",
-    "after":          "A list of narration ids, each of which must already have been heard."
+    "after": "A list of narration ids, each of which must already have been heard."
   }
 }
