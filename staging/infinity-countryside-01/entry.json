@@ -1,0 +1,30 @@
+{
+  "id": "infinity-countryside-01",
+  "text": "The terraces climb the hill, wall upon wall, built by hands long gone. There seems to be no top to them, only more.",
+  "duration": 10.24,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 5.6,
+      "text": "The terraces climb the hill, wall upon wall, built by hands long gone."
+    },
+    {
+      "t": 7.2,
+      "e": 10.24,
+      "text": "There seems to be no top to them, only more."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The terraces climb the hill, wall upon wall, built by hands long gone. There seems to be no top to them, only more.",
+  "rendered": "2026-12-05T20:32:18Z",
+  "trigger": "countryside",
+  "when": {
+    "minPlayMinutes": 45.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

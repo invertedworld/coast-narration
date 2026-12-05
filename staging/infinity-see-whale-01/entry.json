@@ -1,0 +1,32 @@
+{
+  "id": "infinity-see-whale-01",
+  "text": "It moves as though it had all the time there is. Perhaps, out here, it does.",
+  "duration": 7.19,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.08,
+      "text": "It moves as though it had all the time there is."
+    },
+    {
+      "t": 4.68,
+      "e": 7.19,
+      "text": "Perhaps, out here, it does."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] It moves as though it had all the time there is. Perhaps, out here, it does.",
+  "rendered": "2026-12-05T20:32:12Z",
+  "trigger": "see-whale",
+  "when": {
+    "after": [
+      "see-whale-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

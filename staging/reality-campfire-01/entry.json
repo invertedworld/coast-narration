@@ -1,0 +1,40 @@
+{
+  "id": "reality-campfire-01",
+  "text": "Beyond the firelight something is attending to me, patient and without a face. I tell myself it is only the dark.",
+  "duration": 9.64,
+  "cues": [
+    {
+      "t": 0.22,
+      "e": 3.61,
+      "text": "Beyond the firelight something is attending to me,"
+    },
+    {
+      "t": 3.61,
+      "e": 5.93,
+      "text": "patient and without a face."
+    },
+    {
+      "t": 7.53,
+      "e": 9.65,
+      "text": "I tell myself it is only the dark."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Beyond the firelight something is attending to me, patient and without a face. I tell myself it is only the dark.",
+  "rendered": "2026-12-05T20:34:09Z",
+  "trigger": "campfire",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 3.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

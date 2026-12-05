@@ -1,0 +1,38 @@
+{
+  "id": "reality-see-person-02",
+  "text": "They walk the same path every time I pass. I wonder whether they ever feel, as I do, that their steps are being chosen for them.",
+  "duration": 8.84,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.4,
+      "text": "They walk the same path every time I pass."
+    },
+    {
+      "t": 4.0,
+      "e": 8.84,
+      "text": "I wonder whether they ever feel, as I do, that their steps are being chosen for them."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] They walk the same path every time I pass. I wonder whether they ever feel, as I do, that their steps are being chosen for them.",
+  "rendered": "2026-12-05T20:34:03Z",
+  "trigger": "see-person",
+  "when": {
+    "minPlayMinutes": 40.0,
+    "after": [
+      "reality-see-person-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

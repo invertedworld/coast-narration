@@ -1,0 +1,33 @@
+{
+  "id": "infinity-fly-01",
+  "text": "The higher I rise, the more islands there are. No map I can imagine would be large enough to hold them.",
+  "duration": 7.01,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.64,
+      "text": "The higher I rise, the more islands there are."
+    },
+    {
+      "t": 4.24,
+      "e": 7.01,
+      "text": "No map I can imagine would be large enough to hold them."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The higher I rise, the more islands there are. No map I can imagine would be large enough to hold them.",
+  "rendered": "2026-12-05T20:32:10Z",
+  "trigger": "fly",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

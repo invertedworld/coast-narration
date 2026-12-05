@@ -1,0 +1,28 @@
+{
+  "id": "hear-bells-01",
+  "text": "Bells ring out across the rooftops. I find myself counting them without meaning to.",
+  "duration": 6.2,
+  "cues": [
+    {
+      "t": 0.16,
+      "e": 2.16,
+      "text": "Bells ring out across the rooftops."
+    },
+    {
+      "t": 3.76,
+      "e": 6.2,
+      "text": "I find myself counting them without meaning to."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Bells ring out across the rooftops. I find myself counting them without meaning to.",
+  "rendered": "2026-12-05T20:31:32Z",
+  "trigger": "hear-bells",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Only the church bell is heard at present: the clock bell has no recording."
+}

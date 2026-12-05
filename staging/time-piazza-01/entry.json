@@ -1,0 +1,36 @@
+{
+  "id": "time-piazza-01",
+  "text": "The clock on the tower says one thing and my body says another. I have stopped asking which is right.",
+  "duration": 8.48,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 3.95,
+      "text": "The clock on the tower says one thing and my body says another."
+    },
+    {
+      "t": 5.55,
+      "e": 7.63,
+      "text": "I have stopped asking which is right."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The clock on the tower says one thing and my body says another. I have stopped asking which is right.",
+  "rendered": "2026-12-05T20:33:06Z",
+  "trigger": "piazza",
+  "when": {
+    "night": true
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 3.0
+    }
+  ],
+  "note": "Placeholder."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "reality-fly-01",
+  "text": "I am rising over the island, and I have no idea how. It feels less like flying than like being lifted, as a hand lifts a piece from a board to look at it.",
+  "duration": 11.65,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 4.16,
+      "text": "I am rising over the island, and I have no idea how."
+    },
+    {
+      "t": 5.76,
+      "e": 9.04,
+      "text": "It feels less like flying than like being lifted,"
+    },
+    {
+      "t": 9.04,
+      "e": 11.65,
+      "text": "as a hand lifts a piece from a board to look at it."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I am rising over the island, and I have no idea how. It feels less like flying than like being lifted, as a hand lifts a piece from a board to look at it.",
+  "rendered": "2026-12-05T20:34:06Z",
+  "trigger": "fly",
+  "when": {
+    "minPlayMinutes": 10.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

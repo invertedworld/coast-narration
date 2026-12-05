@@ -1,0 +1,30 @@
+{
+  "id": "solitude-wild-01",
+  "text": "Up here there is no one to see me. I begin to wonder whether a person no one sees is quite there at all.",
+  "duration": 7.92,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 1.6,
+      "text": "Up here there is no one to see me."
+    },
+    {
+      "t": 3.2,
+      "e": 7.92,
+      "text": "I begin to wonder whether a person no one sees is quite there at all."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Up here there is no one to see me. I begin to wonder whether a person no one sees is quite there at all.",
+  "rendered": "2026-12-05T20:31:39Z",
+  "trigger": "wild",
+  "when": {
+    "minPlayMinutes": 10.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "infinity-see-citadel-02",
+  "text": "Another wall on another hill. Perhaps what I am looking for is inside this one. I have thought that before.",
+  "duration": 10.81,
+  "cues": [
+    {
+      "t": 0.06,
+      "e": 2.55,
+      "text": "Another wall on another hill."
+    },
+    {
+      "t": 4.15,
+      "e": 7.08,
+      "text": "Perhaps what I am looking for is inside this one."
+    },
+    {
+      "t": 8.68,
+      "e": 10.84,
+      "text": "I have thought that before."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Another wall on another hill. Perhaps what I am looking for is inside this one. I have thought that before.",
+  "rendered": "2026-12-05T20:32:28Z",
+  "trigger": "see-citadel",
+  "when": {
+    "after": [
+      "reality-see-citadel-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

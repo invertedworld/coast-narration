@@ -1,0 +1,32 @@
+{
+  "id": "infinity-train-tunnel-01",
+  "text": "The tunnel goes on so long that I begin to think it has no other end, and that we shall simply go on travelling.",
+  "duration": 6.64,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 4.76,
+      "text": "The tunnel goes on so long that I begin to think it has no other end,"
+    },
+    {
+      "t": 4.76,
+      "e": 6.64,
+      "text": "and that we shall simply go on travelling."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The tunnel goes on so long that I begin to think it has no other end, and that we shall simply go on travelling.",
+  "rendered": "2026-12-05T20:32:02Z",
+  "trigger": "train-tunnel",
+  "when": {
+    "after": [
+      "train-tunnel-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

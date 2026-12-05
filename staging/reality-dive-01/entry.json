@@ -1,0 +1,32 @@
+{
+  "id": "reality-dive-01",
+  "text": "Under the water the light ripples on the sand like writing, written and rubbed out and written again.",
+  "duration": 5.76,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.45,
+      "text": "Under the water the light ripples on the sand like writing,"
+    },
+    {
+      "t": 3.45,
+      "e": 5.79,
+      "text": "written and rubbed out and written again."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Under the water the light ripples on the sand like writing, written and rubbed out and written again.",
+  "rendered": "2026-12-05T20:33:46Z",
+  "trigger": "dive",
+  "when": {
+    "after": [
+      "dive-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

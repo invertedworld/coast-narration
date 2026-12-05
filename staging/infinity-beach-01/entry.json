@@ -1,0 +1,32 @@
+{
+  "id": "infinity-beach-01",
+  "text": "I try to count the grains of sand in my palm, and give up at forty. The beach runs on for a mile.",
+  "duration": 8.62,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 4.72,
+      "text": "I try to count the grains of sand in my palm, and give up at forty."
+    },
+    {
+      "t": 6.32,
+      "e": 8.62,
+      "text": "The beach runs on for a mile."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I try to count the grains of sand in my palm, and give up at forty. The beach runs on for a mile.",
+  "rendered": "2026-12-05T20:32:10Z",
+  "trigger": "beach",
+  "when": {
+    "after": [
+      "beach-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

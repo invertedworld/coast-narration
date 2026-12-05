@@ -1,0 +1,28 @@
+{
+  "id": "reality-wild-01",
+  "text": "If I am dreaming, it is the most careful dream I have ever had. Every stone has its own shadow.",
+  "duration": 8.62,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 4.44,
+      "text": "If I am dreaming, it is the most careful dream I have ever had."
+    },
+    {
+      "t": 6.04,
+      "e": 8.62,
+      "text": "Every stone has its own shadow."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] If I am dreaming, it is the most careful dream I have ever had. Every stone has its own shadow.",
+  "rendered": "2026-12-05T20:33:40Z",
+  "trigger": "wild",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

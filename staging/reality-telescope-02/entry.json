@@ -1,0 +1,38 @@
+{
+  "id": "reality-telescope-02",
+  "text": "When I look through the glass I have the strangest sense that someone is looking through it with me, over my shoulder.",
+  "duration": 6.16,
+  "cues": [
+    {
+      "t": 0.04,
+      "e": 5.35,
+      "text": "When I look through the glass I have the strangest sense that someone is looking through it with me,"
+    },
+    {
+      "t": 5.35,
+      "e": 6.19,
+      "text": "over my shoulder."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] When I look through the glass I have the strangest sense that someone is looking through it with me, over my shoulder.",
+  "rendered": "2026-12-05T20:34:03Z",
+  "trigger": "telescope",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "reality-telescope-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

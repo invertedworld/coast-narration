@@ -1,0 +1,30 @@
+{
+  "id": "solitude-harbour-01",
+  "text": "The boats are all tied up for the night, each to its own ring. I have nothing to tie myself to.",
+  "duration": 7.84,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.68,
+      "text": "The boats are all tied up for the night, each to its own ring."
+    },
+    {
+      "t": 5.28,
+      "e": 7.84,
+      "text": "I have nothing to tie myself to."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The boats are all tied up for the night, each to its own ring. I have nothing to tie myself to.",
+  "rendered": "2026-12-05T20:31:52Z",
+  "trigger": "harbour",
+  "when": {
+    "night": true
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

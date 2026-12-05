@@ -1,0 +1,38 @@
+{
+  "id": "reality-see-person-01",
+  "text": "They pass me without a glance. I cannot tell which of us is the more real.",
+  "duration": 5.52,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 1.52,
+      "text": "They pass me without a glance."
+    },
+    {
+      "t": 3.12,
+      "e": 5.52,
+      "text": "I cannot tell which of us is the more real."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] They pass me without a glance. I cannot tell which of us is the more real.",
+  "rendered": "2026-12-05T20:33:42Z",
+  "trigger": "see-person",
+  "when": {
+    "minPlayMinutes": 10.0,
+    "after": [
+      "see-person-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

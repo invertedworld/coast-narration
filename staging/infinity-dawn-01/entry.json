@@ -1,0 +1,30 @@
+{
+  "id": "infinity-dawn-01",
+  "text": "Somewhere it is always dawn. The light goes round the world like a lamp carried through an endless house.",
+  "duration": 8.37,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.87,
+      "text": "Somewhere it is always dawn."
+    },
+    {
+      "t": 4.47,
+      "e": 8.4,
+      "text": "The light goes round the world like a lamp carried through an endless house."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Somewhere it is always dawn. The light goes round the world like a lamp carried through an endless house.",
+  "rendered": "2026-12-05T20:32:15Z",
+  "trigger": "dawn",
+  "when": {
+    "minPlayMinutes": 60.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

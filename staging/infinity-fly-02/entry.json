@@ -1,0 +1,43 @@
+{
+  "id": "infinity-fly-02",
+  "text": "From up here I can see where the land ends, and beyond it more land beginning. Whatever is guiding me will not let me reach the edge.",
+  "duration": 9.08,
+  "cues": [
+    {
+      "t": 0.04,
+      "e": 2.39,
+      "text": "From up here I can see where the land ends,"
+    },
+    {
+      "t": 2.39,
+      "e": 4.19,
+      "text": "and beyond it more land beginning."
+    },
+    {
+      "t": 5.79,
+      "e": 9.11,
+      "text": "Whatever is guiding me will not let me reach the edge."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] From up here I can see where the land ends, and beyond it more land beginning. Whatever is guiding me will not let me reach the edge.",
+  "rendered": "2026-12-05T20:32:31Z",
+  "trigger": "fly",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "infinity-fly-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: a search without end."
+}

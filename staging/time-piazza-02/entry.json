@@ -1,0 +1,41 @@
+{
+  "id": "time-piazza-02",
+  "text": "I know the name of every bird that crosses this square, and I do not know my own. Somebody has chosen very carefully what I should be allowed to keep.",
+  "duration": 11.43,
+  "cues": [
+    {
+      "t": 0.85,
+      "e": 4.11,
+      "text": "I know the name of every bird that crosses this square,"
+    },
+    {
+      "t": 4.11,
+      "e": 6.13,
+      "text": "and I do not know my own."
+    },
+    {
+      "t": 7.73,
+      "e": 11.44,
+      "text": "Somebody has chosen very carefully what I should be allowed to keep."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I know the name of every bird that crosses this square, and I do not know my own. Somebody has chosen very carefully what I should be allowed to keep.",
+  "rendered": "2026-12-05T20:33:12Z",
+  "trigger": "piazza",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 4.0
+    }
+  ],
+  "note": "Placeholder. Unease: lost memory."
+}

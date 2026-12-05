@@ -1,0 +1,30 @@
+{
+  "id": "time-see-ferry-01",
+  "text": "Somewhere there must be a ferry that brought me here. I watch each one go by as though it might remember me.",
+  "duration": 8.52,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 3.28,
+      "text": "Somewhere there must be a ferry that brought me here."
+    },
+    {
+      "t": 4.88,
+      "e": 8.52,
+      "text": "I watch each one go by as though it might remember me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Somewhere there must be a ferry that brought me here. I watch each one go by as though it might remember me.",
+  "rendered": "2026-12-05T20:33:27Z",
+  "trigger": "see-ferry",
+  "when": {
+    "minPlayMinutes": 25.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "see-person-01",
+  "text": "So I am not alone here. The people go about their business as if nothing about this place were strange at all.",
+  "duration": 8.6,
+  "cues": [
+    {
+      "t": 0.22,
+      "e": 1.53,
+      "text": "So I am not alone here."
+    },
+    {
+      "t": 3.13,
+      "e": 8.61,
+      "text": "The people go about their business as if nothing about this place were strange at all."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] So I am not alone here. The people go about their business as if nothing about this place were strange at all.",
+  "rendered": "2026-12-05T20:31:17Z",
+  "trigger": "see-person",
+  "when": {
+    "minPlayMinutes": 2.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

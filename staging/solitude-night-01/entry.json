@@ -1,0 +1,33 @@
+{
+  "id": "solitude-night-01",
+  "text": "There is a quiet that comes only when no one in the world knows where you are. I have it now, and it is larger than I expected.",
+  "duration": 9.3,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 4.52,
+      "text": "There is a quiet that comes only when no one in the world knows where you are."
+    },
+    {
+      "t": 6.12,
+      "e": 9.3,
+      "text": "I have it now, and it is larger than I expected."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] There is a quiet that comes only when no one in the world knows where you are. I have it now, and it is larger than I expected.",
+  "rendered": "2026-12-05T20:31:48Z",
+  "trigger": "night",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "night-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

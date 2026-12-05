@@ -1,0 +1,41 @@
+{
+  "id": "reality-piazza-03",
+  "text": "I have stopped here, in the middle of the square, for no reason I can name. It is as though I am waiting to be told where to go next.",
+  "duration": 9.33,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 1.31,
+      "text": "I have stopped here,"
+    },
+    {
+      "t": 1.31,
+      "e": 4.56,
+      "text": "in the middle of the square, for no reason I can name."
+    },
+    {
+      "t": 6.16,
+      "e": 9.33,
+      "text": "It is as though I am waiting to be told where to go next."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I have stopped here, in the middle of the square, for no reason I can name. It is as though I am waiting to be told where to go next.",
+  "rendered": "2026-12-05T20:33:57Z",
+  "trigger": "piazza",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 4.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

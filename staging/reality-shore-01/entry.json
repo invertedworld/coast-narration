@@ -1,0 +1,28 @@
+{
+  "id": "reality-shore-01",
+  "text": "The waves break on the rocks in patterns that never quite repeat. If this is an illusion, it is a very patient one.",
+  "duration": 8.11,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.2,
+      "text": "The waves break on the rocks in patterns that never quite repeat."
+    },
+    {
+      "t": 4.8,
+      "e": 8.11,
+      "text": "If this is an illusion, it is a very patient one."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The waves break on the rocks in patterns that never quite repeat. If this is an illusion, it is a very patient one.",
+  "rendered": "2026-12-05T20:33:33Z",
+  "trigger": "shore",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

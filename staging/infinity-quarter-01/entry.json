@@ -1,0 +1,30 @@
+{
+  "id": "infinity-quarter-01",
+  "text": "The lanes branch, and branch again. Each turning opens on another, and I begin to believe they could go on like this for ever.",
+  "duration": 9.28,
+  "cues": [
+    {
+      "t": 0.12,
+      "e": 2.98,
+      "text": "The lanes branch, and branch again."
+    },
+    {
+      "t": 4.58,
+      "e": 9.3,
+      "text": "Each turning opens on another, and I begin to believe they could go on like this for ever."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The lanes branch, and branch again. Each turning opens on another, and I begin to believe they could go on like this for ever.",
+  "rendered": "2026-12-05T20:32:16Z",
+  "trigger": "quarter",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

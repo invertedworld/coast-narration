@@ -1,0 +1,34 @@
+{
+  "id": "solitude-shore-01",
+  "text": "The sea keeps up its long conversation with the rocks. I find I do not mind being left out of it.",
+  "duration": 8.04,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 3.04,
+      "text": "The sea keeps up its long conversation with the rocks."
+    },
+    {
+      "t": 4.64,
+      "e": 8.04,
+      "text": "I find I do not mind being left out of it."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The sea keeps up its long conversation with the rocks. I find I do not mind being left out of it.",
+  "rendered": "2026-12-05T20:31:38Z",
+  "trigger": "shore",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 4.0
+    }
+  ],
+  "note": "Placeholder."
+}

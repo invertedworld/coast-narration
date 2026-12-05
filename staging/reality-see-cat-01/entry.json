@@ -1,0 +1,37 @@
+{
+  "id": "reality-see-cat-01",
+  "text": "The cat looks at me as if it knows something about this place that I do not. Perhaps it does.",
+  "duration": 7.78,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 4.36,
+      "text": "The cat looks at me as if it knows something about this place that I do not."
+    },
+    {
+      "t": 5.96,
+      "e": 7.78,
+      "text": "Perhaps it does."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The cat looks at me as if it knows something about this place that I do not. Perhaps it does.",
+  "rendered": "2026-12-05T20:33:34Z",
+  "trigger": "see-cat",
+  "when": {
+    "after": [
+      "see-cat-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Placeholder."
+}

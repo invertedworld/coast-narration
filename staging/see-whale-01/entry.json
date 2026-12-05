@@ -1,0 +1,28 @@
+{
+  "id": "see-whale-01",
+  "text": "Far out on the water a whale breaks the surface, and for a moment the whole sea seems to breathe.",
+  "duration": 6.16,
+  "cues": [
+    {
+      "t": 0.22,
+      "e": 3.38,
+      "text": "Far out on the water a whale breaks the surface,"
+    },
+    {
+      "t": 3.38,
+      "e": 6.16,
+      "text": "and for a moment the whole sea seems to breathe."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Far out on the water a whale breaks the surface, and for a moment the whole sea seems to breathe.",
+  "rendered": "2026-12-05T20:31:17Z",
+  "trigger": "see-whale",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

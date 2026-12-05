@@ -1,0 +1,30 @@
+{
+  "id": "solitude-swimming-01",
+  "text": "Out here, with my ears in the water, the whole world is the sound of my own heart.",
+  "duration": 5.52,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 2.6,
+      "text": "Out here, with my ears in the water,"
+    },
+    {
+      "t": 2.6,
+      "e": 5.52,
+      "text": "the whole world is the sound of my own heart."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Out here, with my ears in the water, the whole world is the sound of my own heart.",
+  "rendered": "2026-12-05T20:31:55Z",
+  "trigger": "swimming",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "reality-hear-gulls-01",
+  "text": "The gulls call to one another across the harbour. They, at least, seem quite sure where they are.",
+  "duration": 7.17,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.4,
+      "text": "The gulls call to one another across the harbour."
+    },
+    {
+      "t": 4.0,
+      "e": 7.17,
+      "text": "They, at least, seem quite sure where they are."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The gulls call to one another across the harbour. They, at least, seem quite sure where they are.",
+  "rendered": "2026-12-05T20:33:53Z",
+  "trigger": "hear-gulls",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

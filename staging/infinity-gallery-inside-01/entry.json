@@ -1,0 +1,37 @@
+{
+  "id": "infinity-gallery-inside-01",
+  "text": "One picture shows a room with a picture in it, and in that picture another room. I look away before I fall in.",
+  "duration": 8.42,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 2.76,
+      "text": "One picture shows a room with a picture in it,"
+    },
+    {
+      "t": 2.76,
+      "e": 5.08,
+      "text": "and in that picture another room."
+    },
+    {
+      "t": 6.68,
+      "e": 8.42,
+      "text": "I look away before I fall in."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] One picture shows a room with a picture in it, and in that picture another room. I look away before I fall in.",
+  "rendered": "2026-12-05T20:32:21Z",
+  "trigger": "gallery-inside",
+  "when": {
+    "after": [
+      "enter-gallery-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

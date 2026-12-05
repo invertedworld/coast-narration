@@ -1,0 +1,35 @@
+{
+  "id": "time-swim-01",
+  "text": "The water closes over my shoulders, and for a moment I almost remember something: a voice, a room, a name. Then it is gone.",
+  "duration": 12.42,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.44,
+      "text": "The water closes over my shoulders,"
+    },
+    {
+      "t": 2.44,
+      "e": 9.2,
+      "text": "and for a moment I almost remember something: a voice, a room, a name."
+    },
+    {
+      "t": 10.8,
+      "e": 12.42,
+      "text": "Then it is gone."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The water closes over my shoulders, and for a moment I almost remember something: a voice, a room, a name. Then it is gone.",
+  "rendered": "2026-12-05T20:33:32Z",
+  "trigger": "swim",
+  "when": {
+    "minPlayMinutes": 15.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

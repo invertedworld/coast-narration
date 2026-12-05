@@ -1,0 +1,28 @@
+{
+  "id": "time-church-01",
+  "text": "The church steps are worn hollow by feet. A hundred years of mornings, and mine among them now.",
+  "duration": 7.92,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.8,
+      "text": "The church steps are worn hollow by feet."
+    },
+    {
+      "t": 4.4,
+      "e": 7.92,
+      "text": "A hundred years of mornings, and mine among them now."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The church steps are worn hollow by feet. A hundred years of mornings, and mine among them now.",
+  "rendered": "2026-12-05T20:32:50Z",
+  "trigger": "church",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

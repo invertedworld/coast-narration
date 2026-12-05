@@ -1,0 +1,38 @@
+{
+  "id": "reality-citadel-01",
+  "text": "The walls are old, but I cannot find the gate by which anyone first came in. Perhaps there never was a first.",
+  "duration": 9.44,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 1.34,
+      "text": "The walls are old,"
+    },
+    {
+      "t": 1.34,
+      "e": 4.8,
+      "text": "but I cannot find the gate by which anyone first came in."
+    },
+    {
+      "t": 6.4,
+      "e": 9.44,
+      "text": "Perhaps there never was a first."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The walls are old, but I cannot find the gate by which anyone first came in. Perhaps there never was a first.",
+  "rendered": "2026-12-05T20:33:48Z",
+  "trigger": "citadel",
+  "when": {
+    "minPlayMinutes": 20.0,
+    "after": [
+      "citadel-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

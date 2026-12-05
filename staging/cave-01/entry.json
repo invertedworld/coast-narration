@@ -1,0 +1,28 @@
+{
+  "id": "cave-01",
+  "text": "The light falls away behind me. The sea's voice is different in here, hollow and close.",
+  "duration": 8.59,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.2,
+      "text": "The light falls away behind me."
+    },
+    {
+      "t": 3.8,
+      "e": 7.95,
+      "text": "The sea's voice is different in here, hollow and close."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The light falls away behind me. The sea's voice is different in here, hollow and close.",
+  "rendered": "2026-12-05T20:31:26Z",
+  "trigger": "cave",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

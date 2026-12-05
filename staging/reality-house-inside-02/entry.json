@@ -1,0 +1,39 @@
+{
+  "id": "reality-house-inside-02",
+  "text": "I turned to look round the room before I had decided to. It is a small thing, but I have begun to keep a list of such small things.",
+  "duration": 8.72,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.72,
+      "text": "I turned to look round the room before I had decided to."
+    },
+    {
+      "t": 4.32,
+      "e": 8.72,
+      "text": "It is a small thing, but I have begun to keep a list of such small things."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I turned to look round the room before I had decided to. It is a small thing, but I have begun to keep a list of such small things.",
+  "rendered": "2026-12-05T20:34:03Z",
+  "trigger": "house-inside",
+  "when": {
+    "minPlayMinutes": 45.0,
+    "after": [
+      "reality-house-inside-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "looked",
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "time-valley-01",
+  "text": "The valley holds the light longer than the hills around it, as if it were trying to keep the day a little while more.",
+  "duration": 5.68,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 3.36,
+      "text": "The valley holds the light longer than the hills around it,"
+    },
+    {
+      "t": 3.36,
+      "e": 5.71,
+      "text": "as if it were trying to keep the day a little while more."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The valley holds the light longer than the hills around it, as if it were trying to keep the day a little while more.",
+  "rendered": "2026-12-05T20:33:09Z",
+  "trigger": "valley",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "valley-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

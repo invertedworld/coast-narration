@@ -1,0 +1,38 @@
+{
+  "id": "time-sit-01",
+  "text": "I meant to rest for a minute. The shadows have moved across the square, and I did not see them go.",
+  "duration": 8.85,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.04,
+      "text": "I meant to rest for a minute."
+    },
+    {
+      "t": 3.64,
+      "e": 7.81,
+      "text": "The shadows have moved across the square, and I did not see them go."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I meant to rest for a minute. The shadows have moved across the square, and I did not see them go.",
+  "rendered": "2026-12-05T20:32:53Z",
+  "trigger": "sit",
+  "when": {
+    "minPlayMinutes": 10.0,
+    "after": [
+      "sit-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 5.0
+    }
+  ],
+  "note": "Placeholder."
+}

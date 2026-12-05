@@ -1,0 +1,33 @@
+{
+  "id": "hear-ship-horn-01",
+  "text": "In the distance I hear what sounds like a ship's horn, reverberating around the hills.",
+  "duration": 4.96,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.33,
+      "text": "In the distance I hear what sounds like a ship's horn,"
+    },
+    {
+      "t": 3.33,
+      "e": 4.96,
+      "text": "reverberating around the hills."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] In the distance I hear what sounds like a ship's horn, reverberating around the hills.",
+  "rendered": "2026-12-05T20:31:12Z",
+  "trigger": "hear-ship-horn",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Your line. Heard only from a horn 150 m or more away."
+}

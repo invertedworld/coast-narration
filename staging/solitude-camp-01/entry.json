@@ -1,0 +1,37 @@
+{
+  "id": "solitude-camp-01",
+  "text": "I make my bed beneath the trees. There is no one to say goodnight to, so I say it to the island.",
+  "duration": 8.2,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 1.84,
+      "text": "I make my bed beneath the trees."
+    },
+    {
+      "t": 3.44,
+      "e": 8.2,
+      "text": "There is no one to say goodnight to, so I say it to the island."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I make my bed beneath the trees. There is no one to say goodnight to, so I say it to the island.",
+  "rendered": "2026-12-05T20:31:56Z",
+  "trigger": "camp",
+  "when": {
+    "after": [
+      "camp-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

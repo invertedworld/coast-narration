@@ -1,0 +1,36 @@
+{
+  "id": "infinity-church-inside-01",
+  "text": "The painted ceiling opens into a sky with no edge to it. Someone wanted the roof to go on for ever.",
+  "duration": 7.69,
+  "cues": [
+    {
+      "t": 0.11,
+      "e": 3.91,
+      "text": "The painted ceiling opens into a sky with no edge to it."
+    },
+    {
+      "t": 5.51,
+      "e": 7.72,
+      "text": "Someone wanted the roof to go on for ever."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The painted ceiling opens into a sky with no edge to it. Someone wanted the roof to go on for ever.",
+  "rendered": "2026-12-05T20:32:18Z",
+  "trigger": "church-inside",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "looked",
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

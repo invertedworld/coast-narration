@@ -1,0 +1,35 @@
+{
+  "id": "infinity-train-departs-01",
+  "text": "We pull away again. There is always another station, and I am always expected at it, though no one is ever there to meet me.",
+  "duration": 9.67,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 1.04,
+      "text": "We pull away again."
+    },
+    {
+      "t": 2.64,
+      "e": 7.86,
+      "text": "There is always another station, and I am always expected at it,"
+    },
+    {
+      "t": 7.86,
+      "e": 9.67,
+      "text": "though no one is ever there to meet me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] We pull away again. There is always another station, and I am always expected at it, though no one is ever there to meet me.",
+  "rendered": "2026-12-05T20:32:25Z",
+  "trigger": "train-departs",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

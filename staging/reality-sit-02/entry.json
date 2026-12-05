@@ -1,0 +1,35 @@
+{
+  "id": "reality-sit-02",
+  "text": "I did not mean to sit down. I noticed only afterwards that I had, as one notices that a door has closed.",
+  "duration": 8.04,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 1.84,
+      "text": "I did not mean to sit down."
+    },
+    {
+      "t": 3.44,
+      "e": 8.04,
+      "text": "I noticed only afterwards that I had, as one notices that a door has closed."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I did not mean to sit down. I noticed only afterwards that I had, as one notices that a door has closed.",
+  "rendered": "2026-12-05T20:33:56Z",
+  "trigger": "sit",
+  "when": {
+    "minPlayMinutes": 15.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 3.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

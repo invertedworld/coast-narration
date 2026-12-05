@@ -1,0 +1,28 @@
+{
+  "id": "reality-swimming-01",
+  "text": "The water is cold against my skin. Whatever else this place may be, the sea is certainly real enough.",
+  "duration": 7.57,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 1.95,
+      "text": "The water is cold against my skin."
+    },
+    {
+      "t": 3.55,
+      "e": 7.6,
+      "text": "Whatever else this place may be, the sea is certainly real enough."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The water is cold against my skin. Whatever else this place may be, the sea is certainly real enough.",
+  "rendered": "2026-12-05T20:33:39Z",
+  "trigger": "swimming",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

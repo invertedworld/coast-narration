@@ -1,0 +1,35 @@
+{
+  "id": "infinity-photo-01",
+  "text": "Every picture I take is of a place I have been. I begin to think I am meant to fill some vast album, and that it has no last page.",
+  "duration": 10.32,
+  "cues": [
+    {
+      "t": 0.22,
+      "e": 2.88,
+      "text": "Every picture I take is of a place I have been."
+    },
+    {
+      "t": 4.48,
+      "e": 10.32,
+      "text": "I begin to think I am meant to fill some vast album, and that it has no last page."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Every picture I take is of a place I have been. I begin to think I am meant to fill some vast album, and that it has no last page.",
+  "rendered": "2026-12-05T20:32:47Z",
+  "trigger": "photo",
+  "when": {
+    "minPlayMinutes": 60.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Placeholder. Unease: a search without end."
+}

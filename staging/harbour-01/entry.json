@@ -1,0 +1,28 @@
+{
+  "id": "harbour-01",
+  "text": "Boats lie at their moorings, nodding to one another. The air smells of salt and tarred rope.",
+  "duration": 7.34,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.12,
+      "text": "Boats lie at their moorings, nodding to one another."
+    },
+    {
+      "t": 4.72,
+      "e": 7.34,
+      "text": "The air smells of salt and tarred rope."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Boats lie at their moorings, nodding to one another. The air smells of salt and tarred rope.",
+  "rendered": "2026-12-05T20:31:25Z",
+  "trigger": "harbour",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

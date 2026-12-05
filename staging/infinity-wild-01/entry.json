@@ -1,0 +1,30 @@
+{
+  "id": "infinity-wild-01",
+  "text": "From the high ground the islands go on to the edge of sight, each a little paler than the last, until I cannot tell the land from the sky.",
+  "duration": 8.88,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 4.16,
+      "text": "From the high ground the islands go on to the edge of sight,"
+    },
+    {
+      "t": 4.16,
+      "e": 8.88,
+      "text": "each a little paler than the last, until I cannot tell the land from the sky."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] From the high ground the islands go on to the edge of sight, each a little paler than the last, until I cannot tell the land from the sky.",
+  "rendered": "2026-12-05T20:32:08Z",
+  "trigger": "wild",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

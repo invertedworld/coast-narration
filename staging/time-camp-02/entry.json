@@ -1,0 +1,38 @@
+{
+  "id": "time-camp-02",
+  "text": "I lie down and hope to dream. A dream would at least be something that belonged to me.",
+  "duration": 7.5,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 2.76,
+      "text": "I lie down and hope to dream."
+    },
+    {
+      "t": 4.36,
+      "e": 7.5,
+      "text": "A dream would at least be something that belonged to me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I lie down and hope to dream. A dream would at least be something that belonged to me.",
+  "rendered": "2026-12-05T20:33:24Z",
+  "trigger": "camp",
+  "when": {
+    "minPlayMinutes": 60.0,
+    "after": [
+      "time-camp-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: lost memory."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "reality-dawn-02",
+  "text": "I do not remember sleeping, and yet here is the morning. Someone has moved the night out of my way.",
+  "duration": 8.01,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 4.04,
+      "text": "I do not remember sleeping, and yet here is the morning."
+    },
+    {
+      "t": 5.64,
+      "e": 8.01,
+      "text": "Someone has moved the night out of my way."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I do not remember sleeping, and yet here is the morning. Someone has moved the night out of my way.",
+  "rendered": "2026-12-05T20:34:16Z",
+  "trigger": "dawn",
+  "when": {
+    "minPlayMinutes": 90.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

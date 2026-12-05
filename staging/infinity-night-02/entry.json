@@ -1,0 +1,34 @@
+{
+  "id": "infinity-night-02",
+  "text": "In the dark the sea and the sky are the same colour, and the island floats between them in nothing at all.",
+  "duration": 7.28,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.94,
+      "text": "In the dark the sea and the sky are the same colour,"
+    },
+    {
+      "t": 3.94,
+      "e": 7.28,
+      "text": "and the island floats between them in nothing at all."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] In the dark the sea and the sky are the same colour, and the island floats between them in nothing at all.",
+  "rendered": "2026-12-05T20:32:21Z",
+  "trigger": "night",
+  "when": {
+    "hours": [
+      0.0,
+      4.0
+    ],
+    "minPlayMinutes": 60.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

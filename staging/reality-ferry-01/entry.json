@@ -1,0 +1,30 @@
+{
+  "id": "reality-ferry-01",
+  "text": "The ferry goes where it goes, and so, it seems, do I. I cannot remember the last time I chose a direction for myself.",
+  "duration": 8.48,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.6,
+      "text": "The ferry goes where it goes, and so, it seems, do I."
+    },
+    {
+      "t": 5.2,
+      "e": 8.48,
+      "text": "I cannot remember the last time I chose a direction for myself."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The ferry goes where it goes, and so, it seems, do I. I cannot remember the last time I chose a direction for myself.",
+  "rendered": "2026-12-05T20:34:08Z",
+  "trigger": "ferry",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

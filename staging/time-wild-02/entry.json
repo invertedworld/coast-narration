@@ -1,0 +1,32 @@
+{
+  "id": "time-wild-02",
+  "text": "Somewhere behind all this there was a life. I can feel the shape of it, like a room I have just left, though I cannot see back into it.",
+  "duration": 9.72,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.88,
+      "text": "Somewhere behind all this there was a life."
+    },
+    {
+      "t": 4.48,
+      "e": 9.72,
+      "text": "I can feel the shape of it, like a room I have just left, though I cannot see back into it."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Somewhere behind all this there was a life. I can feel the shape of it, like a room I have just left, though I cannot see back into it.",
+  "rendered": "2026-12-05T20:33:21Z",
+  "trigger": "wild",
+  "when": {
+    "after": [
+      "time-wild-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

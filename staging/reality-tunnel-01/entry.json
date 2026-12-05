@@ -1,0 +1,33 @@
+{
+  "id": "reality-tunnel-01",
+  "text": "In the dark of the tunnel I put out a hand to the wall, to be sure it is there. It is.",
+  "duration": 8.63,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 3.87,
+      "text": "In the dark of the tunnel I put out a hand to the wall,"
+    },
+    {
+      "t": 3.87,
+      "e": 5.56,
+      "text": "to be sure it is there."
+    },
+    {
+      "t": 7.16,
+      "e": 7.83,
+      "text": "It is."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] In the dark of the tunnel I put out a hand to the wall, to be sure it is there. It is.",
+  "rendered": "2026-12-05T20:33:43Z",
+  "trigger": "tunnel",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

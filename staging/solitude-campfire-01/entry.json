@@ -1,0 +1,33 @@
+{
+  "id": "solitude-campfire-01",
+  "text": "The fire makes a small room of light in the dark, and I sit in it as one sits at home.",
+  "duration": 5.52,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.46,
+      "text": "The fire makes a small room of light in the dark,"
+    },
+    {
+      "t": 3.46,
+      "e": 5.52,
+      "text": "and I sit in it as one sits at home."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The fire makes a small room of light in the dark, and I sit in it as one sits at home.",
+  "rendered": "2026-12-05T20:31:41Z",
+  "trigger": "campfire",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 3.0
+    }
+  ],
+  "note": "Placeholder."
+}

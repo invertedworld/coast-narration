@@ -1,0 +1,43 @@
+{
+  "id": "time-sit-02",
+  "text": "When I sit still, my memories ought to come and find me. None come. I wonder whether I had any to begin with.",
+  "duration": 9.84,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.2,
+      "text": "When I sit still, my memories ought to come and find me."
+    },
+    {
+      "t": 4.8,
+      "e": 6.34,
+      "text": "None come."
+    },
+    {
+      "t": 7.94,
+      "e": 9.84,
+      "text": "I wonder whether I had any to begin with."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] When I sit still, my memories ought to come and find me. None come. I wonder whether I had any to begin with.",
+  "rendered": "2026-12-05T20:33:12Z",
+  "trigger": "sit",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "time-sit-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 5.0
+    }
+  ],
+  "note": "Placeholder. Unease: lost memory."
+}

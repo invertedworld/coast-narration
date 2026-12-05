@@ -1,0 +1,38 @@
+{
+  "id": "infinity-quarter-02",
+  "text": "Each time I think I have reached the last street, another opens beyond it. Whoever set me looking has made very sure the looking will not end.",
+  "duration": 10.25,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 3.01,
+      "text": "Each time I think I have reached the last street,"
+    },
+    {
+      "t": 3.01,
+      "e": 4.81,
+      "text": "another opens beyond it."
+    },
+    {
+      "t": 6.41,
+      "e": 10.26,
+      "text": "Whoever set me looking has made very sure the looking will not end."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Each time I think I have reached the last street, another opens beyond it. Whoever set me looking has made very sure the looking will not end.",
+  "rendered": "2026-12-05T20:32:25Z",
+  "trigger": "quarter",
+  "when": {
+    "minPlayMinutes": 45.0,
+    "after": [
+      "infinity-quarter-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

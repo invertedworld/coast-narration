@@ -1,0 +1,32 @@
+{
+  "id": "infinity-countryside-02",
+  "text": "I walk on because stopping feels wrong, as though stopping were the one thing I had been forbidden to do.",
+  "duration": 6.32,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 3.12,
+      "text": "I walk on because stopping feels wrong,"
+    },
+    {
+      "t": 3.12,
+      "e": 6.5,
+      "text": "as though stopping were the one thing I had been forbidden to do."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I walk on because stopping feels wrong, as though stopping were the one thing I had been forbidden to do.",
+  "rendered": "2026-12-05T20:32:24Z",
+  "trigger": "countryside",
+  "when": {
+    "after": [
+      "infinity-wild-02"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

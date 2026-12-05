@@ -1,0 +1,39 @@
+{
+  "id": "time-house-inside-02",
+  "text": "There is a coat on the hook that would fit me. I do not remember owning it, and I do not dare to try it on.",
+  "duration": 7.34,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.28,
+      "text": "There is a coat on the hook that would fit me."
+    },
+    {
+      "t": 3.88,
+      "e": 7.34,
+      "text": "I do not remember owning it, and I do not dare to try it on."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] There is a coat on the hook that would fit me. I do not remember owning it, and I do not dare to try it on.",
+  "rendered": "2026-12-05T20:33:15Z",
+  "trigger": "house-inside",
+  "when": {
+    "minPlayMinutes": 40.0,
+    "after": [
+      "time-house-inside-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "looked",
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: lost memory."
+}

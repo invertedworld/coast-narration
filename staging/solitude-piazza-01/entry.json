@@ -1,0 +1,42 @@
+{
+  "id": "solitude-piazza-01",
+  "text": "The café tables are set and the chairs pushed in. It is the kind of place where people meet. I sit and wait, though I could not say for whom.",
+  "duration": 10.77,
+  "cues": [
+    {
+      "t": 0.11,
+      "e": 2.83,
+      "text": "The café tables are set and the chairs pushed in."
+    },
+    {
+      "t": 4.43,
+      "e": 6.48,
+      "text": "It is the kind of place where people meet."
+    },
+    {
+      "t": 8.08,
+      "e": 10.8,
+      "text": "I sit and wait, though I could not say for whom."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The café tables are set and the chairs pushed in. It is the kind of place where people meet. I sit and wait, though I could not say for whom.",
+  "rendered": "2026-12-05T20:31:53Z",
+  "trigger": "piazza",
+  "when": {
+    "night": false,
+    "minPlayMinutes": 15.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 5.0
+    }
+  ],
+  "note": "Placeholder."
+}

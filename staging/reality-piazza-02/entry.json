@@ -1,0 +1,41 @@
+{
+  "id": "reality-piazza-02",
+  "text": "If I sit still long enough, perhaps the world will forget to go on without me. The fountain carries on regardless.",
+  "duration": 8.76,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 2.15,
+      "text": "If I sit still long enough,"
+    },
+    {
+      "t": 2.15,
+      "e": 4.35,
+      "text": "perhaps the world will forget to go on without me."
+    },
+    {
+      "t": 5.95,
+      "e": 8.79,
+      "text": "The fountain carries on regardless."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] If I sit still long enough, perhaps the world will forget to go on without me. The fountain carries on regardless.",
+  "rendered": "2026-12-05T20:33:45Z",
+  "trigger": "piazza",
+  "when": {
+    "minPlayMinutes": 25.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 8.0
+    }
+  ],
+  "note": "Placeholder."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "time-harbour-02",
+  "text": "I keep coming back to the water's edge, as though I had once arrived by sea and were trying to remember how.",
+  "duration": 6.08,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.29,
+      "text": "I keep coming back to the water's edge,"
+    },
+    {
+      "t": 2.29,
+      "e": 6.08,
+      "text": "as though I had once arrived by sea and were trying to remember how."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I keep coming back to the water's edge, as though I had once arrived by sea and were trying to remember how.",
+  "rendered": "2026-12-05T20:33:15Z",
+  "trigger": "harbour",
+  "when": {
+    "minPlayMinutes": 25.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

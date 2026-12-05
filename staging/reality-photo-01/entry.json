@@ -1,0 +1,35 @@
+{
+  "id": "reality-photo-01",
+  "text": "Somebody wanted this picture taken. I pressed the shutter, but I am not at all sure the wish was mine.",
+  "duration": 7.5,
+  "cues": [
+    {
+      "t": 0.36,
+      "e": 2.36,
+      "text": "Somebody wanted this picture taken."
+    },
+    {
+      "t": 3.96,
+      "e": 7.5,
+      "text": "I pressed the shutter, but I am not at all sure the wish was mine."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Somebody wanted this picture taken. I pressed the shutter, but I am not at all sure the wish was mine.",
+  "rendered": "2026-12-05T20:34:05Z",
+  "trigger": "photo",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

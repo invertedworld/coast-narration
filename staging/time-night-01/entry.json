@@ -1,0 +1,33 @@
+{
+  "id": "time-night-01",
+  "text": "It is the middle of the night, and nothing hurries. Even the sea seems to be waiting for the morning.",
+  "duration": 7.54,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.88,
+      "text": "It is the middle of the night, and nothing hurries."
+    },
+    {
+      "t": 4.48,
+      "e": 7.54,
+      "text": "Even the sea seems to be waiting for the morning."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] It is the middle of the night, and nothing hurries. Even the sea seems to be waiting for the morning.",
+  "rendered": "2026-12-05T20:32:52Z",
+  "trigger": "night",
+  "when": {
+    "hours": [
+      0.0,
+      4.0
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

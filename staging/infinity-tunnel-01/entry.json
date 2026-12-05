@@ -1,0 +1,30 @@
+{
+  "id": "infinity-tunnel-01",
+  "text": "The tunnel opens onto daylight, and the daylight onto another tunnel. I begin to feel I am being passed from one to the next.",
+  "duration": 8.6,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 3.87,
+      "text": "The tunnel opens onto daylight, and the daylight onto another tunnel."
+    },
+    {
+      "t": 5.47,
+      "e": 8.63,
+      "text": "I begin to feel I am being passed from one to the next."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The tunnel opens onto daylight, and the daylight onto another tunnel. I begin to feel I am being passed from one to the next.",
+  "rendered": "2026-12-05T20:32:34Z",
+  "trigger": "tunnel",
+  "when": {
+    "minPlayMinutes": 25.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

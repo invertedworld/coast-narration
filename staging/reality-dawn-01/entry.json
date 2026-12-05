@@ -1,0 +1,30 @@
+{
+  "id": "reality-dawn-01",
+  "text": "Each morning the island is exactly where I left it. I am beginning to trust it.",
+  "duration": 6.28,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.48,
+      "text": "Each morning the island is exactly where I left it."
+    },
+    {
+      "t": 4.08,
+      "e": 6.28,
+      "text": "I am beginning to trust it."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Each morning the island is exactly where I left it. I am beginning to trust it.",
+  "rendered": "2026-12-05T20:33:54Z",
+  "trigger": "dawn",
+  "when": {
+    "minPlayMinutes": 120.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

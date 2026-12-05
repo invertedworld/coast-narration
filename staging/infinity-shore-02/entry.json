@@ -1,0 +1,39 @@
+{
+  "id": "infinity-shore-02",
+  "text": "If I stopped here and never moved again, I wonder what would happen. I suspect I would not be allowed to find out.",
+  "duration": 8.32,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 4.08,
+      "text": "If I stopped here and never moved again, I wonder what would happen."
+    },
+    {
+      "t": 5.68,
+      "e": 8.32,
+      "text": "I suspect I would not be allowed to find out."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] If I stopped here and never moved again, I wonder what would happen. I suspect I would not be allowed to find out.",
+  "rendered": "2026-12-05T20:32:37Z",
+  "trigger": "shore",
+  "when": {
+    "minPlayMinutes": 40.0,
+    "after": [
+      "infinity-shore-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 4.0
+    }
+  ],
+  "note": "Placeholder. Unease: a search without end."
+}

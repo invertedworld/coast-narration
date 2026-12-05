@@ -1,0 +1,32 @@
+{
+  "id": "reality-see-dolphin-01",
+  "text": "They leap exactly when I look for them, as though they had been waiting for an audience.",
+  "duration": 4.24,
+  "cues": [
+    {
+      "t": 0.12,
+      "e": 2.53,
+      "text": "They leap exactly when I look for them,"
+    },
+    {
+      "t": 2.53,
+      "e": 4.26,
+      "text": "as though they had been waiting for an audience."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] They leap exactly when I look for them, as though they had been waiting for an audience.",
+  "rendered": "2026-12-05T20:33:51Z",
+  "trigger": "see-dolphin",
+  "when": {
+    "after": [
+      "see-dolphin-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "time-harbour-01",
+  "text": "The boats rise and fall on the tide, twice a day, every day, whether anyone is watching or not.",
+  "duration": 6.16,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 2.61,
+      "text": "The boats rise and fall on the tide,"
+    },
+    {
+      "t": 2.61,
+      "e": 6.16,
+      "text": "twice a day, every day, whether anyone is watching or not."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The boats rise and fall on the tide, twice a day, every day, whether anyone is watching or not.",
+  "rendered": "2026-12-05T20:32:56Z",
+  "trigger": "harbour",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

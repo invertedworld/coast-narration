@@ -1,0 +1,38 @@
+{
+  "id": "solitude-house-inside-01",
+  "text": "Someone chose these curtains and hung these pictures. I touch nothing, like a guest who has come too early.",
+  "duration": 8.16,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 3.38,
+      "text": "Someone chose these curtains and hung these pictures."
+    },
+    {
+      "t": 4.98,
+      "e": 8.18,
+      "text": "I touch nothing, like a guest who has come too early."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Someone chose these curtains and hung these pictures. I touch nothing, like a guest who has come too early.",
+  "rendered": "2026-12-05T20:31:47Z",
+  "trigger": "house-inside",
+  "when": {
+    "after": [
+      "enter-house-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "looked",
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

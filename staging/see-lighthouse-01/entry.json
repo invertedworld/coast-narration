@@ -1,0 +1,30 @@
+{
+  "id": "see-lighthouse-01",
+  "text": "A distant lighthouse sweeps across the land.",
+  "duration": 2.8,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.8,
+      "text": "A distant lighthouse sweeps across the land."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] A distant lighthouse sweeps across the land.",
+  "rendered": "2026-12-05T20:31:11Z",
+  "trigger": "see-lighthouse",
+  "when": {
+    "night": true
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Your line."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "infinity-swimming-01",
+  "text": "Below me the water goes down further than I can see, and further still. I keep my eyes on the sky.",
+  "duration": 8.4,
+  "cues": [
+    {
+      "t": 0.22,
+      "e": 4.32,
+      "text": "Below me the water goes down further than I can see, and further still."
+    },
+    {
+      "t": 5.92,
+      "e": 8.4,
+      "text": "I keep my eyes on the sky."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Below me the water goes down further than I can see, and further still. I keep my eyes on the sky.",
+  "rendered": "2026-12-05T20:32:04Z",
+  "trigger": "swimming",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

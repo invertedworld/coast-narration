@@ -1,0 +1,30 @@
+{
+  "id": "time-shore-01",
+  "text": "The rocks have been worn smooth by the sea, one wave at a time. I wonder how many waves it took, and how many of them I have watched.",
+  "duration": 10.0,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.68,
+      "text": "The rocks have been worn smooth by the sea, one wave at a time."
+    },
+    {
+      "t": 5.28,
+      "e": 10.0,
+      "text": "I wonder how many waves it took, and how many of them I have watched."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The rocks have been worn smooth by the sea, one wave at a time. I wonder how many waves it took, and how many of them I have watched.",
+  "rendered": "2026-12-05T20:33:03Z",
+  "trigger": "shore",
+  "when": {
+    "minPlayMinutes": 15.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "see-train-01",
+  "text": "A train winds along the coast below, its carriages catching the light one after another.",
+  "duration": 5.2,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 2.48,
+      "text": "A train winds along the coast below,"
+    },
+    {
+      "t": 2.48,
+      "e": 5.22,
+      "text": "its carriages catching the light one after another."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] A train winds along the coast below, its carriages catching the light one after another.",
+  "rendered": "2026-12-05T20:31:20Z",
+  "trigger": "see-train",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

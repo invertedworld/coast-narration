@@ -1,0 +1,32 @@
+{
+  "id": "time-citadel-01",
+  "text": "These walls were built against an enemy who never came, or who came so long ago that no one remembers.",
+  "duration": 6.24,
+  "cues": [
+    {
+      "t": 0.13,
+      "e": 3.38,
+      "text": "These walls were built against an enemy who never came,"
+    },
+    {
+      "t": 3.38,
+      "e": 6.26,
+      "text": "or who came so long ago that no one remembers."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] These walls were built against an enemy who never came, or who came so long ago that no one remembers.",
+  "rendered": "2026-12-05T20:33:03Z",
+  "trigger": "citadel",
+  "when": {
+    "after": [
+      "citadel-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

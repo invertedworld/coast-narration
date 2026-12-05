@@ -1,0 +1,32 @@
+{
+  "id": "reality-see-citadel-01",
+  "text": "Another walled town on another hill. I begin to wonder whether someone is building them faster than I can find them.",
+  "duration": 8.14,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.95,
+      "text": "Another walled town on another hill."
+    },
+    {
+      "t": 4.55,
+      "e": 8.17,
+      "text": "I begin to wonder whether someone is building them faster than I can find them."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Another walled town on another hill. I begin to wonder whether someone is building them faster than I can find them.",
+  "rendered": "2026-12-05T20:33:48Z",
+  "trigger": "see-citadel",
+  "when": {
+    "after": [
+      "see-citadel-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

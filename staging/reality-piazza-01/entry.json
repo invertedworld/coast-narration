@@ -1,0 +1,39 @@
+{
+  "id": "reality-piazza-01",
+  "text": "Every tile and every shutter is so precisely made. Too precise, perhaps, for a place that simply grew.",
+  "duration": 9.12,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 3.55,
+      "text": "Every tile and every shutter is so precisely made."
+    },
+    {
+      "t": 5.15,
+      "e": 9.15,
+      "text": "Too precise, perhaps, for a place that simply grew."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Every tile and every shutter is so precisely made. Too precise, perhaps, for a place that simply grew.",
+  "rendered": "2026-12-05T20:33:33Z",
+  "trigger": "piazza",
+  "when": {
+    "minPlayMinutes": 5.0,
+    "after": [
+      "piazza-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 3.0
+    }
+  ],
+  "note": "Placeholder."
+}

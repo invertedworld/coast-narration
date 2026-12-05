@@ -1,0 +1,35 @@
+{
+  "id": "infinity-harbour-01",
+  "text": "Every harbour has a boat waiting, as though each had been told I might come. Not one of them can tell me what I am looking for.",
+  "duration": 8.67,
+  "cues": [
+    {
+      "t": 0.22,
+      "e": 2.43,
+      "text": "Every harbour has a boat waiting,"
+    },
+    {
+      "t": 2.43,
+      "e": 4.76,
+      "text": "as though each had been told I might come."
+    },
+    {
+      "t": 6.36,
+      "e": 8.67,
+      "text": "Not one of them can tell me what I am looking for."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Every harbour has a boat waiting, as though each had been told I might come. Not one of them can tell me what I am looking for.",
+  "rendered": "2026-12-05T20:32:36Z",
+  "trigger": "harbour",
+  "when": {
+    "minPlayMinutes": 50.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

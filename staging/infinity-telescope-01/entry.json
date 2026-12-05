@@ -1,0 +1,42 @@
+{
+  "id": "infinity-telescope-01",
+  "text": "Beyond the far shore there is another shore, and beyond that, I suspect, another. The glass shows me no end to it.",
+  "duration": 9.68,
+  "cues": [
+    {
+      "t": 0.3,
+      "e": 2.77,
+      "text": "Beyond the far shore there is another shore,"
+    },
+    {
+      "t": 2.77,
+      "e": 5.36,
+      "text": "and beyond that, I suspect, another."
+    },
+    {
+      "t": 6.96,
+      "e": 9.68,
+      "text": "The glass shows me no end to it."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Beyond the far shore there is another shore, and beyond that, I suspect, another. The glass shows me no end to it.",
+  "rendered": "2026-12-05T20:32:00Z",
+  "trigger": "telescope",
+  "when": {
+    "after": [
+      "telescope-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Placeholder."
+}

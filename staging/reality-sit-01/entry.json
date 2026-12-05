@@ -1,0 +1,40 @@
+{
+  "id": "reality-sit-01",
+  "text": "Sometimes I close my eyes and listen, and the island is still there when I open them. I find that more comforting than I can say.",
+  "duration": 10.52,
+  "cues": [
+    {
+      "t": 0.18,
+      "e": 3.88,
+      "text": "Sometimes I close my eyes and listen,"
+    },
+    {
+      "t": 3.88,
+      "e": 6.02,
+      "text": "and the island is still there when I open them."
+    },
+    {
+      "t": 7.62,
+      "e": 10.54,
+      "text": "I find that more comforting than I can say."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Sometimes I close my eyes and listen, and the island is still there when I open them. I find that more comforting than I can say.",
+  "rendered": "2026-12-05T20:33:54Z",
+  "trigger": "sit",
+  "when": {
+    "minPlayMinutes": 60.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 5.0
+    }
+  ],
+  "note": "Placeholder."
+}

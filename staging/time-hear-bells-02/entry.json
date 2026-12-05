@@ -1,0 +1,33 @@
+{
+  "id": "time-hear-bells-02",
+  "text": "I have heard the bell strike exactly this hour before, and stood exactly here, and I do not know how many times.",
+  "duration": 7.12,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.35,
+      "text": "I have heard the bell strike exactly this hour before,"
+    },
+    {
+      "t": 3.35,
+      "e": 7.15,
+      "text": "and stood exactly here, and I do not know how many times."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I have heard the bell strike exactly this hour before, and stood exactly here, and I do not know how many times.",
+  "rendered": "2026-12-05T20:33:24Z",
+  "trigger": "hear-bells",
+  "when": {
+    "minPlayMinutes": 40.0,
+    "after": [
+      "time-hear-bells-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

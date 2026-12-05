@@ -1,0 +1,28 @@
+{
+  "id": "ferry-arrives-01",
+  "text": "An island rises ahead. I do not remember it, and yet I feel that I ought to.",
+  "duration": 6.28,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 1.44,
+      "text": "An island rises ahead."
+    },
+    {
+      "t": 3.04,
+      "e": 6.28,
+      "text": "I do not remember it, and yet I feel that I ought to."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] An island rises ahead. I do not remember it, and yet I feel that I ought to.",
+  "rendered": "2026-12-05T20:31:30Z",
+  "trigger": "ferry-arrives",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

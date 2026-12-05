@@ -1,0 +1,30 @@
+{
+  "id": "time-beach-01",
+  "text": "The tide has taken my footprints again. I begin to think the island does the same with my days.",
+  "duration": 6.98,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.44,
+      "text": "The tide has taken my footprints again."
+    },
+    {
+      "t": 4.04,
+      "e": 6.98,
+      "text": "I begin to think the island does the same with my days."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The tide has taken my footprints again. I begin to think the island does the same with my days.",
+  "rendered": "2026-12-05T20:33:26Z",
+  "trigger": "beach",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

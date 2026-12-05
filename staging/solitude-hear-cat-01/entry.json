@@ -1,0 +1,28 @@
+{
+  "id": "solitude-hear-cat-01",
+  "text": "Somewhere a cat complains to nobody in particular. I know exactly how it feels.",
+  "duration": 7.52,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.52,
+      "text": "Somewhere a cat complains to nobody in particular."
+    },
+    {
+      "t": 5.12,
+      "e": 7.52,
+      "text": "I know exactly how it feels."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Somewhere a cat complains to nobody in particular. I know exactly how it feels.",
+  "rendered": "2026-12-05T20:31:49Z",
+  "trigger": "hear-cat",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "infinity-isle-02",
+  "text": "Each island I reach shows me the next. It is like a corridor of doors, each opening on another, and I am not permitted to stop opening them.",
+  "duration": 10.16,
+  "cues": [
+    {
+      "t": 0.09,
+      "e": 2.67,
+      "text": "Each island I reach shows me the next."
+    },
+    {
+      "t": 4.27,
+      "e": 8.29,
+      "text": "It is like a corridor of doors, each opening on another,"
+    },
+    {
+      "t": 8.29,
+      "e": 10.19,
+      "text": "and I am not permitted to stop opening them."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Each island I reach shows me the next. It is like a corridor of doors, each opening on another, and I am not permitted to stop opening them.",
+  "rendered": "2026-12-05T20:32:37Z",
+  "trigger": "isle",
+  "when": {
+    "after": [
+      "infinity-isle-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

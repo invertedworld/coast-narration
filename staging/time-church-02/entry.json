@@ -1,0 +1,30 @@
+{
+  "id": "time-church-02",
+  "text": "The names cut into the stone by the door are worn almost away. I read them anyway, half hoping to find my own among them.",
+  "duration": 9.28,
+  "cues": [
+    {
+      "t": 0.17,
+      "e": 4.41,
+      "text": "The names cut into the stone by the door are worn almost away."
+    },
+    {
+      "t": 6.01,
+      "e": 9.29,
+      "text": "I read them anyway, half hoping to find my own among them."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The names cut into the stone by the door are worn almost away. I read them anyway, half hoping to find my own among them.",
+  "rendered": "2026-12-05T20:33:22Z",
+  "trigger": "church",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

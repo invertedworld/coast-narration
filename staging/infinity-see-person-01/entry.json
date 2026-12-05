@@ -1,0 +1,35 @@
+{
+  "id": "infinity-see-person-01",
+  "text": "I want to ask them what I am searching for. I have the absurd conviction that they would know, and that they have been told not to say.",
+  "duration": 9.36,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.16,
+      "text": "I want to ask them what I am searching for."
+    },
+    {
+      "t": 3.76,
+      "e": 9.36,
+      "text": "I have the absurd conviction that they would know, and that they have been told not to say."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I want to ask them what I am searching for. I have the absurd conviction that they would know, and that they have been told not to say.",
+  "rendered": "2026-12-05T20:32:38Z",
+  "trigger": "see-person",
+  "when": {
+    "minPlayMinutes": 60.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: a search without end."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "camp-01",
+  "text": "As the hour was late I decided to make camp for the night.",
+  "duration": 3.12,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 3.12,
+      "text": "As the hour was late I decided to make camp for the night."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] As the hour was late I decided to make camp for the night.",
+  "rendered": "2026-12-05T20:31:14Z",
+  "trigger": "camp",
+  "when": {
+    "night": true
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Your line."
+}

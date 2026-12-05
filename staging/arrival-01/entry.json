@@ -1,0 +1,35 @@
+{
+  "id": "arrival-01",
+  "text": "I find myself in a place familiar yet somehow unreal. I do not know how I came here or where I am from.",
+  "duration": 8.48,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 3.6,
+      "text": "I find myself in a place familiar yet somehow unreal."
+    },
+    {
+      "t": 5.2,
+      "e": 8.48,
+      "text": "I do not know how I came here or where I am from."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {
+    "stability": 0.5
+  },
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I find myself in a place familiar yet somehow unreal. I do not know how I came here or where I am from.",
+  "rendered": "2026-12-04T09:34:37Z",
+  "trigger": "arrive",
+  "when": {},
+  "priority": 10,
+  "once": true,
+  "note": "Your line. Rendered with v3 and staged; awaiting approval.",
+  "wait": [
+    {
+      "delay": 5.0
+    }
+  ]
+}

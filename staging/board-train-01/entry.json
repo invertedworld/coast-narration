@@ -1,0 +1,33 @@
+{
+  "id": "board-train-01",
+  "text": "I take my seat. Wherever this train is going, it seems to know the way better than I do.",
+  "duration": 7.03,
+  "cues": [
+    {
+      "t": 0.35,
+      "e": 1.48,
+      "text": "I take my seat."
+    },
+    {
+      "t": 3.08,
+      "e": 7.03,
+      "text": "Wherever this train is going, it seems to know the way better than I do."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I take my seat. Wherever this train is going, it seems to know the way better than I do.",
+  "rendered": "2026-12-05T20:31:28Z",
+  "trigger": "board-train",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 3.0
+    }
+  ],
+  "note": "Placeholder."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "reality-hear-gulls-02",
+  "text": "The gulls go wherever they please. I envy them that more than I envy them their wings.",
+  "duration": 6.6,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.4,
+      "text": "The gulls go wherever they please."
+    },
+    {
+      "t": 4.0,
+      "e": 6.6,
+      "text": "I envy them that more than I envy them their wings."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The gulls go wherever they please. I envy them that more than I envy them their wings.",
+  "rendered": "2026-12-05T20:34:11Z",
+  "trigger": "hear-gulls",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "reality-hear-gulls-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

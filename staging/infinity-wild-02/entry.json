@@ -1,0 +1,30 @@
+{
+  "id": "infinity-wild-02",
+  "text": "There is something I am meant to find. I am as sure of that as I am of anything, and I have no idea what it is.",
+  "duration": 8.84,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.32,
+      "text": "There is something I am meant to find."
+    },
+    {
+      "t": 3.92,
+      "e": 8.84,
+      "text": "I am as sure of that as I am of anything, and I have no idea what it is."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] There is something I am meant to find. I am as sure of that as I am of anything, and I have no idea what it is.",
+  "rendered": "2026-12-05T20:32:22Z",
+  "trigger": "wild",
+  "when": {
+    "minPlayMinutes": 15.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

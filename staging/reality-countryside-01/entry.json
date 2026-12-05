@@ -1,0 +1,35 @@
+{
+  "id": "reality-countryside-01",
+  "text": "There is a pull in me, gentle and constant, like a current under still water. I walk where it takes me, and I have stopped pretending it is my own idea.",
+  "duration": 12.28,
+  "cues": [
+    {
+      "t": 0.29,
+      "e": 2.08,
+      "text": "There is a pull in me,"
+    },
+    {
+      "t": 2.08,
+      "e": 6.16,
+      "text": "gentle and constant, like a current under still water."
+    },
+    {
+      "t": 7.76,
+      "e": 12.28,
+      "text": "I walk where it takes me, and I have stopped pretending it is my own idea."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] There is a pull in me, gentle and constant, like a current under still water. I walk where it takes me, and I have stopped pretending it is my own idea.",
+  "rendered": "2026-12-05T20:34:13Z",
+  "trigger": "countryside",
+  "when": {
+    "minPlayMinutes": 25.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

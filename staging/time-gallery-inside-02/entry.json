@@ -1,0 +1,39 @@
+{
+  "id": "time-gallery-inside-02",
+  "text": "These pictures are mine. I know they are mine, and I remember taking almost none of them.",
+  "duration": 6.22,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 1.48,
+      "text": "These pictures are mine."
+    },
+    {
+      "t": 3.08,
+      "e": 6.22,
+      "text": "I know they are mine, and I remember taking almost none of them."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] These pictures are mine. I know they are mine, and I remember taking almost none of them.",
+  "rendered": "2026-12-05T20:33:17Z",
+  "trigger": "gallery-inside",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "time-gallery-inside-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "looked",
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: lost memory."
+}

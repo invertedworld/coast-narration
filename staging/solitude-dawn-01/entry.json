@@ -1,0 +1,33 @@
+{
+  "id": "solitude-dawn-01",
+  "text": "No one else is awake to see the sun come up. It rises anyway, as if it had been waiting for me.",
+  "duration": 7.32,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.68,
+      "text": "No one else is awake to see the sun come up."
+    },
+    {
+      "t": 4.28,
+      "e": 7.32,
+      "text": "It rises anyway, as if it had been waiting for me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] No one else is awake to see the sun come up. It rises anyway, as if it had been waiting for me.",
+  "rendered": "2026-12-05T20:31:55Z",
+  "trigger": "dawn",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "dawn-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

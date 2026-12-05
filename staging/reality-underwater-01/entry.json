@@ -1,0 +1,30 @@
+{
+  "id": "reality-underwater-01",
+  "text": "I hold my breath far longer than I ought to be able to. Some rule I once knew has quietly stopped applying to me.",
+  "duration": 8.48,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 3.04,
+      "text": "I hold my breath far longer than I ought to be able to."
+    },
+    {
+      "t": 4.64,
+      "e": 8.48,
+      "text": "Some rule I once knew has quietly stopped applying to me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I hold my breath far longer than I ought to be able to. Some rule I once knew has quietly stopped applying to me.",
+  "rendered": "2026-12-05T20:34:17Z",
+  "trigger": "underwater",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

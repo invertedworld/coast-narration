@@ -1,0 +1,35 @@
+{
+  "id": "infinity-hear-whale-01",
+  "text": "Somewhere out there a whale is singing. It sounds like something calling across a great distance, and I cannot tell whether it is calling me.",
+  "duration": 9.71,
+  "cues": [
+    {
+      "t": 0.1,
+      "e": 2.8,
+      "text": "Somewhere out there a whale is singing."
+    },
+    {
+      "t": 4.4,
+      "e": 7.65,
+      "text": "It sounds like something calling across a great distance,"
+    },
+    {
+      "t": 7.65,
+      "e": 9.71,
+      "text": "and I cannot tell whether it is calling me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Somewhere out there a whale is singing. It sounds like something calling across a great distance, and I cannot tell whether it is calling me.",
+  "rendered": "2026-12-05T20:32:46Z",
+  "trigger": "hear-whale",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "infinity-hear-ship-horn-01",
+  "text": "The horn sounds again, and the hills give it back, and give it back again, fainter each time, as if it would never quite stop.",
+  "duration": 8.4,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.13,
+      "text": "The horn sounds again, and the hills give it back,"
+    },
+    {
+      "t": 3.13,
+      "e": 8.4,
+      "text": "and give it back again, fainter each time, as if it would never quite stop."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The horn sounds again, and the hills give it back, and give it back again, fainter each time, as if it would never quite stop.",
+  "rendered": "2026-12-05T20:32:16Z",
+  "trigger": "hear-ship-horn",
+  "when": {
+    "after": [
+      "hear-ship-horn-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

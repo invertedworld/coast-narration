@@ -1,0 +1,30 @@
+{
+  "id": "infinity-isle-01",
+  "text": "From this small rock I can see a dozen others, and from each of them, I suppose, a dozen more.",
+  "duration": 6.08,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.08,
+      "text": "From this small rock I can see a dozen others,"
+    },
+    {
+      "t": 3.08,
+      "e": 6.08,
+      "text": "and from each of them, I suppose, a dozen more."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] From this small rock I can see a dozen others, and from each of them, I suppose, a dozen more.",
+  "rendered": "2026-12-05T20:32:19Z",
+  "trigger": "isle",
+  "when": {
+    "minPlayMinutes": 30.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

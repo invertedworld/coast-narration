@@ -1,0 +1,32 @@
+{
+  "id": "time-hear-bells-01",
+  "text": "The bell strikes the hour, and I realise I have no appointment to keep. The hours pass over me like weather.",
+  "duration": 8.36,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 4.27,
+      "text": "The bell strikes the hour, and I realise I have no appointment to keep."
+    },
+    {
+      "t": 5.87,
+      "e": 8.39,
+      "text": "The hours pass over me like weather."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The bell strikes the hour, and I realise I have no appointment to keep. The hours pass over me like weather.",
+  "rendered": "2026-12-05T20:32:49Z",
+  "trigger": "hear-bells",
+  "when": {
+    "after": [
+      "hear-bells-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

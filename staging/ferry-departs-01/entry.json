@@ -1,0 +1,23 @@
+{
+  "id": "ferry-departs-01",
+  "text": "The ferry eases away from the quay, and the town grows small behind us.",
+  "duration": 4.24,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 4.24,
+      "text": "The ferry eases away from the quay, and the town grows small behind us."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The ferry eases away from the quay, and the town grows small behind us.",
+  "rendered": "2026-12-05T20:31:28Z",
+  "trigger": "ferry-departs",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

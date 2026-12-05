@@ -1,0 +1,33 @@
+{
+  "id": "time-ferry-01",
+  "text": "I watch the wake close up behind us. That is how the past seems to work here: it closes up behind me and leaves no mark.",
+  "duration": 10.37,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.84,
+      "text": "I watch the wake close up behind us."
+    },
+    {
+      "t": 4.44,
+      "e": 10.37,
+      "text": "That is how the past seems to work here: it closes up behind me and leaves no mark."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I watch the wake close up behind us. That is how the past seems to work here: it closes up behind me and leaves no mark.",
+  "rendered": "2026-12-05T20:33:21Z",
+  "trigger": "ferry",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "solitude-ferry-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

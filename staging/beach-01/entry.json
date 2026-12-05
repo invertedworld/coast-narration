@@ -1,0 +1,28 @@
+{
+  "id": "beach-01",
+  "text": "The sand is pale and fine. The sea comes in, considers me for a moment, and goes out again.",
+  "duration": 9.89,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 2.76,
+      "text": "The sand is pale and fine."
+    },
+    {
+      "t": 4.36,
+      "e": 9.89,
+      "text": "The sea comes in, considers me for a moment, and goes out again."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The sand is pale and fine. The sea comes in, considers me for a moment, and goes out again.",
+  "rendered": "2026-12-05T20:31:25Z",
+  "trigger": "beach",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "infinity-train-coach-01",
+  "text": "The rails run on ahead of us, and behind us, as though they had been laid round the whole world and joined.",
+  "duration": 6.32,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.85,
+      "text": "The rails run on ahead of us, and behind us,"
+    },
+    {
+      "t": 2.85,
+      "e": 6.32,
+      "text": "as though they had been laid round the whole world and joined."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The rails run on ahead of us, and behind us, as though they had been laid round the whole world and joined.",
+  "rendered": "2026-12-05T20:32:12Z",
+  "trigger": "train-coach",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

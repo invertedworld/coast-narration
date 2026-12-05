@@ -1,0 +1,35 @@
+{
+  "id": "time-quarter-02",
+  "text": "I try to remember yesterday, and find only this street, and the one before it. Before that there is nothing at all, as clean as a new page.",
+  "duration": 9.94,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 1.69,
+      "text": "I try to remember yesterday,"
+    },
+    {
+      "t": 1.69,
+      "e": 4.76,
+      "text": "and find only this street, and the one before it."
+    },
+    {
+      "t": 6.36,
+      "e": 9.94,
+      "text": "Before that there is nothing at all, as clean as a new page."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I try to remember yesterday, and find only this street, and the one before it. Before that there is nothing at all, as clean as a new page.",
+  "rendered": "2026-12-05T20:33:10Z",
+  "trigger": "quarter",
+  "when": {
+    "minPlayMinutes": 15.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

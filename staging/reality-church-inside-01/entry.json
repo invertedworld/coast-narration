@@ -1,0 +1,36 @@
+{
+  "id": "reality-church-inside-01",
+  "text": "I light no candle and say no prayer, and yet the silence here feels like an answer to something.",
+  "duration": 5.44,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.71,
+      "text": "I light no candle and say no prayer,"
+    },
+    {
+      "t": 2.71,
+      "e": 5.47,
+      "text": "and yet the silence here feels like an answer to something."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I light no candle and say no prayer, and yet the silence here feels like an answer to something.",
+  "rendered": "2026-12-05T20:33:40Z",
+  "trigger": "church-inside",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 3.0
+    }
+  ],
+  "note": "Placeholder."
+}

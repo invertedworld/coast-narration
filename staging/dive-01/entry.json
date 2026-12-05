@@ -1,0 +1,28 @@
+{
+  "id": "dive-01",
+  "text": "Under the water the world is green and silent, and for a moment I am no one at all.",
+  "duration": 7.28,
+  "cues": [
+    {
+      "t": 0.22,
+      "e": 3.88,
+      "text": "Under the water the world is green and silent,"
+    },
+    {
+      "t": 3.88,
+      "e": 7.28,
+      "text": "and for a moment I am no one at all."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Under the water the world is green and silent, and for a moment I am no one at all.",
+  "rendered": "2026-12-05T20:31:33Z",
+  "trigger": "dive",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

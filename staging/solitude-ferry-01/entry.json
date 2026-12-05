@@ -1,0 +1,32 @@
+{
+  "id": "solitude-ferry-01",
+  "text": "On deck the wind takes my words before I can say them, so I say nothing, and watch the wake unspool behind us.",
+  "duration": 7.2,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 3.65,
+      "text": "On deck the wind takes my words before I can say them,"
+    },
+    {
+      "t": 3.65,
+      "e": 7.2,
+      "text": "so I say nothing, and watch the wake unspool behind us."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] On deck the wind takes my words before I can say them, so I say nothing, and watch the wake unspool behind us.",
+  "rendered": "2026-12-05T20:31:44Z",
+  "trigger": "ferry",
+  "when": {
+    "after": [
+      "ferry-departs-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

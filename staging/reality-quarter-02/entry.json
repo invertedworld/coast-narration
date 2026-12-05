@@ -1,0 +1,30 @@
+{
+  "id": "reality-quarter-02",
+  "text": "I took that turning without choosing it. My feet seem to know a reason for going this way, and they have not shared it with me.",
+  "duration": 8.25,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.36,
+      "text": "I took that turning without choosing it."
+    },
+    {
+      "t": 3.96,
+      "e": 8.25,
+      "text": "My feet seem to know a reason for going this way, and they have not shared it with me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I took that turning without choosing it. My feet seem to know a reason for going this way, and they have not shared it with me.",
+  "rendered": "2026-12-05T20:33:56Z",
+  "trigger": "quarter",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "enter-gallery-01",
+  "text": "Pictures line the walls. Some of the places in them seem familiar, though I could not say why.",
+  "duration": 7.54,
+  "cues": [
+    {
+      "t": 0.44,
+      "e": 1.44,
+      "text": "Pictures line the walls."
+    },
+    {
+      "t": 3.04,
+      "e": 7.54,
+      "text": "Some of the places in them seem familiar, though I could not say why."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Pictures line the walls. Some of the places in them seem familiar, though I could not say why.",
+  "rendered": "2026-12-05T20:31:22Z",
+  "trigger": "enter-gallery",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "looked",
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Waits until the player turns to look round."
+}

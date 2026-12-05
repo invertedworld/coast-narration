@@ -1,0 +1,32 @@
+{
+  "id": "solitude-photo-01",
+  "text": "I have taken many pictures now, and I am in none of them.",
+  "duration": 3.2,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 3.2,
+      "text": "I have taken many pictures now, and I am in none of them."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I have taken many pictures now, and I am in none of them.",
+  "rendered": "2026-12-05T20:31:57Z",
+  "trigger": "photo",
+  "when": {
+    "after": [
+      "photo-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Placeholder."
+}

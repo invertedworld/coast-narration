@@ -1,0 +1,28 @@
+{
+  "id": "time-train-departs-01",
+  "text": "The train pulls away, and the station slips into the past, where everything I know seems to be kept.",
+  "duration": 5.84,
+  "cues": [
+    {
+      "t": 0.12,
+      "e": 1.48,
+      "text": "The train pulls away,"
+    },
+    {
+      "t": 1.48,
+      "e": 5.86,
+      "text": "and the station slips into the past, where everything I know seems to be kept."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The train pulls away, and the station slips into the past, where everything I know seems to be kept.",
+  "rendered": "2026-12-05T20:32:55Z",
+  "trigger": "train-departs",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

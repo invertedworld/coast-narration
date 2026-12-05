@@ -1,0 +1,28 @@
+{
+  "id": "see-dolphin-01",
+  "text": "Dolphins keep pace with us, rising and falling as though stitching the sea together.",
+  "duration": 4.64,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.08,
+      "text": "Dolphins keep pace with us,"
+    },
+    {
+      "t": 2.08,
+      "e": 4.67,
+      "text": "rising and falling as though stitching the sea together."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Dolphins keep pace with us, rising and falling as though stitching the sea together.",
+  "rendered": "2026-12-05T20:31:17Z",
+  "trigger": "see-dolphin",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

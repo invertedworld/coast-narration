@@ -1,0 +1,32 @@
+{
+  "id": "infinity-underwater-01",
+  "text": "The blue below has no floor that I can find. It only grows darker, patiently, as far as I dare to look.",
+  "duration": 9.31,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.76,
+      "text": "The blue below has no floor that I can find."
+    },
+    {
+      "t": 5.36,
+      "e": 9.31,
+      "text": "It only grows darker, patiently, as far as I dare to look."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The blue below has no floor that I can find. It only grows darker, patiently, as far as I dare to look.",
+  "rendered": "2026-12-05T20:32:05Z",
+  "trigger": "underwater",
+  "when": {
+    "after": [
+      "dive-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

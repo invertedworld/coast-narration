@@ -1,0 +1,35 @@
+{
+  "id": "reality-shore-02",
+  "text": "I was on a hillside a moment ago. I am sure of it. Now I am standing by the sea, and I cannot account for the walk between.",
+  "duration": 10.92,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.12,
+      "text": "I was on a hillside a moment ago."
+    },
+    {
+      "t": 3.72,
+      "e": 5.06,
+      "text": "I am sure of it."
+    },
+    {
+      "t": 6.66,
+      "e": 10.92,
+      "text": "Now I am standing by the sea, and I cannot account for the walk between."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I was on a hillside a moment ago. I am sure of it. Now I am standing by the sea, and I cannot account for the walk between.",
+  "rendered": "2026-12-05T20:34:00Z",
+  "trigger": "shore",
+  "when": {
+    "minPlayMinutes": 35.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

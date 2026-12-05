@@ -1,0 +1,35 @@
+{
+  "id": "reality-board-train-01",
+  "text": "I find myself aboard again. I have no memory of buying a ticket, or of deciding where I was going.",
+  "duration": 7.3,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 2.04,
+      "text": "I find myself aboard again."
+    },
+    {
+      "t": 3.64,
+      "e": 7.3,
+      "text": "I have no memory of buying a ticket, or of deciding where I was going."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I find myself aboard again. I have no memory of buying a ticket, or of deciding where I was going.",
+  "rendered": "2026-12-05T20:34:06Z",
+  "trigger": "board-train",
+  "when": {
+    "minPlayMinutes": 25.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 3.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

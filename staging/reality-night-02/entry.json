@@ -1,0 +1,35 @@
+{
+  "id": "reality-night-02",
+  "text": "Sometimes the whole world stops: the sea, the birds, the smoke from the chimneys, and I stop with it. Then it all goes on again, and nobody seems to have noticed.",
+  "duration": 13.64,
+  "cues": [
+    {
+      "t": 0.58,
+      "e": 2.9,
+      "text": "Sometimes the whole world stops:"
+    },
+    {
+      "t": 2.9,
+      "e": 8.44,
+      "text": "the sea, the birds, the smoke from the chimneys, and I stop with it."
+    },
+    {
+      "t": 10.04,
+      "e": 13.64,
+      "text": "Then it all goes on again, and nobody seems to have noticed."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Sometimes the whole world stops: the sea, the birds, the smoke from the chimneys, and I stop with it. Then it all goes on again, and nobody seems to have noticed.",
+  "rendered": "2026-12-05T20:34:00Z",
+  "trigger": "night",
+  "when": {
+    "minPlayMinutes": 40.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

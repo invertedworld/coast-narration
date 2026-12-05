@@ -1,0 +1,33 @@
+{
+  "id": "infinity-beach-02",
+  "text": "I walk the length of the beach and come to the rocks at its end, and beyond the rocks, of course, there is another beach.",
+  "duration": 6.56,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 3.88,
+      "text": "I walk the length of the beach and come to the rocks at its end,"
+    },
+    {
+      "t": 3.88,
+      "e": 6.56,
+      "text": "and beyond the rocks, of course, there is another beach."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I walk the length of the beach and come to the rocks at its end, and beyond the rocks, of course, there is another beach.",
+  "rendered": "2026-12-05T20:32:41Z",
+  "trigger": "beach",
+  "when": {
+    "minPlayMinutes": 60.0,
+    "after": [
+      "infinity-beach-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

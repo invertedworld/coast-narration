@@ -1,0 +1,30 @@
+{
+  "id": "time-night-03",
+  "text": "The nights come round faster than they should. I am certain a day used to be longer than this.",
+  "duration": 6.72,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.8,
+      "text": "The nights come round faster than they should."
+    },
+    {
+      "t": 4.4,
+      "e": 6.72,
+      "text": "I am certain a day used to be longer than this."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The nights come round faster than they should. I am certain a day used to be longer than this.",
+  "rendered": "2026-12-05T20:33:13Z",
+  "trigger": "night",
+  "when": {
+    "minPlayMinutes": 50.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "time-train-arrives-01",
+  "text": "As we come into the station I have the clearest feeling that I have been met here before. I cannot think by whom.",
+  "duration": 9.92,
+  "cues": [
+    {
+      "t": 1.27,
+      "e": 6.24,
+      "text": "As we come into the station I have the clearest feeling that I have been met here before."
+    },
+    {
+      "t": 7.84,
+      "e": 9.92,
+      "text": "I cannot think by whom."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] As we come into the station I have the clearest feeling that I have been met here before. I cannot think by whom.",
+  "rendered": "2026-12-05T20:33:19Z",
+  "trigger": "train-arrives",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

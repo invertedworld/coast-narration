@@ -1,0 +1,28 @@
+{
+  "id": "train-tunnel-01",
+  "text": "The tunnel swallows the light, and for a while there is only the sound of the wheels.",
+  "duration": 5.36,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.6,
+      "text": "The tunnel swallows the light,"
+    },
+    {
+      "t": 2.6,
+      "e": 5.36,
+      "text": "and for a while there is only the sound of the wheels."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The tunnel swallows the light, and for a while there is only the sound of the wheels.",
+  "rendered": "2026-12-05T20:31:28Z",
+  "trigger": "train-tunnel",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

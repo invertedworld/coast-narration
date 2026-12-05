@@ -1,0 +1,30 @@
+{
+  "id": "time-dawn-02",
+  "text": "The light comes back as if for the first time. Perhaps, for the light, it is.",
+  "duration": 6.96,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.32,
+      "text": "The light comes back as if for the first time."
+    },
+    {
+      "t": 4.92,
+      "e": 6.96,
+      "text": "Perhaps, for the light, it is."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The light comes back as if for the first time. Perhaps, for the light, it is.",
+  "rendered": "2026-12-05T20:33:01Z",
+  "trigger": "dawn",
+  "when": {
+    "minPlayMinutes": 90.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

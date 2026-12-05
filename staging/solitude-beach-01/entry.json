@@ -1,0 +1,30 @@
+{
+  "id": "solitude-beach-01",
+  "text": "My footprints are the only ones on the sand tonight. The sea is already smoothing them away.",
+  "duration": 7.18,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 3.07,
+      "text": "My footprints are the only ones on the sand tonight."
+    },
+    {
+      "t": 4.67,
+      "e": 7.21,
+      "text": "The sea is already smoothing them away."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] My footprints are the only ones on the sand tonight. The sea is already smoothing them away.",
+  "rendered": "2026-12-05T20:31:53Z",
+  "trigger": "beach",
+  "when": {
+    "night": true
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "enter-church-01",
+  "text": "The cool of the church closes round me. My footsteps sound too loud, as if I had no right to be here.",
+  "duration": 7.96,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.52,
+      "text": "The cool of the church closes round me."
+    },
+    {
+      "t": 4.12,
+      "e": 7.96,
+      "text": "My footsteps sound too loud, as if I had no right to be here."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The cool of the church closes round me. My footsteps sound too loud, as if I had no right to be here.",
+  "rendered": "2026-12-05T20:31:23Z",
+  "trigger": "enter-church",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

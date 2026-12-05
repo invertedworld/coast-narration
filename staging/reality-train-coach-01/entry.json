@@ -1,0 +1,32 @@
+{
+  "id": "reality-train-coach-01",
+  "text": "The country slides past the window, faithful in every detail. I could almost believe it was being drawn just ahead of us.",
+  "duration": 8.68,
+  "cues": [
+    {
+      "t": 0.12,
+      "e": 4.34,
+      "text": "The country slides past the window, faithful in every detail."
+    },
+    {
+      "t": 5.94,
+      "e": 8.7,
+      "text": "I could almost believe it was being drawn just ahead of us."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The country slides past the window, faithful in every detail. I could almost believe it was being drawn just ahead of us.",
+  "rendered": "2026-12-05T20:33:51Z",
+  "trigger": "train-coach",
+  "when": {
+    "after": [
+      "board-train-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

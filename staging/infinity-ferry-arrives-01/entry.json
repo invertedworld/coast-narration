@@ -1,0 +1,38 @@
+{
+  "id": "infinity-ferry-arrives-01",
+  "text": "Another island. I know before we land that what I am looking for is not here either, and I shall go ashore all the same.",
+  "duration": 9.4,
+  "cues": [
+    {
+      "t": 0.37,
+      "e": 1.52,
+      "text": "Another island."
+    },
+    {
+      "t": 3.12,
+      "e": 7.66,
+      "text": "I know before we land that what I am looking for is not here either,"
+    },
+    {
+      "t": 7.66,
+      "e": 9.4,
+      "text": "and I shall go ashore all the same."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Another island. I know before we land that what I am looking for is not here either, and I shall go ashore all the same.",
+  "rendered": "2026-12-05T20:32:27Z",
+  "trigger": "ferry-arrives",
+  "when": {
+    "minPlayMinutes": 40.0,
+    "after": [
+      "time-ferry-arrives-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "infinity-dawn-02",
+  "text": "The sun is up, and something is already urging me on. I have not been given a day of rest since I came, and I do not expect one.",
+  "duration": 9.4,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.2,
+      "text": "The sun is up, and something is already urging me on."
+    },
+    {
+      "t": 4.8,
+      "e": 9.4,
+      "text": "I have not been given a day of rest since I came, and I do not expect one."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The sun is up, and something is already urging me on. I have not been given a day of rest since I came, and I do not expect one.",
+  "rendered": "2026-12-05T20:32:44Z",
+  "trigger": "dawn",
+  "when": {
+    "minPlayMinutes": 150.0,
+    "after": [
+      "infinity-dawn-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

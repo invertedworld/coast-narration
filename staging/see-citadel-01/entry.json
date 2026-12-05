@@ -1,0 +1,28 @@
+{
+  "id": "see-citadel-01",
+  "text": "It looks like some kind of citadel, with a high wall surrounding the village.",
+  "duration": 4.88,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 2.27,
+      "text": "It looks like some kind of citadel,"
+    },
+    {
+      "t": 2.27,
+      "e": 4.88,
+      "text": "with a high wall surrounding the village."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] It looks like some kind of citadel, with a high wall surrounding the village.",
+  "rendered": "2026-12-05T20:31:09Z",
+  "trigger": "see-citadel",
+  "when": {},
+  "priority": 5,
+  "once": true,
+  "note": "Your line."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "reality-wild-02",
+  "text": "I have the feeling of being watched, though not from any direction I can turn to face. It is closer than that, and somehow above.",
+  "duration": 11.58,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.61,
+      "text": "I have the feeling of being watched,"
+    },
+    {
+      "t": 2.61,
+      "e": 4.99,
+      "text": "though not from any direction I can turn to face."
+    },
+    {
+      "t": 6.59,
+      "e": 10.73,
+      "text": "It is closer than that, and somehow above."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I have the feeling of being watched, though not from any direction I can turn to face. It is closer than that, and somehow above.",
+  "rendered": "2026-12-05T20:34:00Z",
+  "trigger": "wild",
+  "when": {
+    "minPlayMinutes": 25.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 3.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

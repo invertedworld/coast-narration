@@ -1,0 +1,33 @@
+{
+  "id": "time-house-inside-01",
+  "text": "A calendar hangs on the wall, open at a month I do not recognise. No one has turned the page.",
+  "duration": 8.45,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 4.24,
+      "text": "A calendar hangs on the wall, open at a month I do not recognise."
+    },
+    {
+      "t": 5.84,
+      "e": 8.45,
+      "text": "No one has turned the page."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] A calendar hangs on the wall, open at a month I do not recognise. No one has turned the page.",
+  "rendered": "2026-12-05T20:33:03Z",
+  "trigger": "house-inside",
+  "when": {
+    "minPlayMinutes": 20.0,
+    "after": [
+      "enter-house-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "time-ferry-arrives-01",
+  "text": "The town comes towards us as slowly as a memory returning.",
+  "duration": 4.16,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 4.16,
+      "text": "The town comes towards us as slowly as a memory returning."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The town comes towards us as slowly as a memory returning.",
+  "rendered": "2026-12-05T20:32:55Z",
+  "trigger": "ferry-arrives",
+  "when": {
+    "after": [
+      "ferry-arrives-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

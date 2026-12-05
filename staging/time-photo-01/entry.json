@@ -1,0 +1,38 @@
+{
+  "id": "time-photo-01",
+  "text": "Another picture. I am collecting moments as though one day I expect to be asked where the time went.",
+  "duration": 7.56,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 0.91,
+      "text": "Another picture."
+    },
+    {
+      "t": 2.51,
+      "e": 7.59,
+      "text": "I am collecting moments as though one day I expect to be asked where the time went."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Another picture. I am collecting moments as though one day I expect to be asked where the time went.",
+  "rendered": "2026-12-05T20:32:58Z",
+  "trigger": "photo",
+  "when": {
+    "minPlayMinutes": 20.0,
+    "after": [
+      "photo-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Placeholder."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "reality-cave-02",
+  "text": "In the dark I hold up my hand and cannot see it. For a moment I am not sure there is anyone here to hold it up.",
+  "duration": 8.26,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.2,
+      "text": "In the dark I hold up my hand and cannot see it."
+    },
+    {
+      "t": 4.8,
+      "e": 8.26,
+      "text": "For a moment I am not sure there is anyone here to hold it up."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] In the dark I hold up my hand and cannot see it. For a moment I am not sure there is anyone here to hold it up.",
+  "rendered": "2026-12-05T20:34:16Z",
+  "trigger": "cave",
+  "when": {
+    "after": [
+      "reality-cave-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

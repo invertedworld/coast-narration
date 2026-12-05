@@ -1,0 +1,30 @@
+{
+  "id": "reality-harbour-02",
+  "text": "Everyone here moves as though they had somewhere to be. I move as though I were being sent somewhere, and I cannot tell by whom.",
+  "duration": 8.52,
+  "cues": [
+    {
+      "t": 0.06,
+      "e": 2.83,
+      "text": "Everyone here moves as though they had somewhere to be."
+    },
+    {
+      "t": 4.43,
+      "e": 8.55,
+      "text": "I move as though I were being sent somewhere, and I cannot tell by whom."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Everyone here moves as though they had somewhere to be. I move as though I were being sent somewhere, and I cannot tell by whom.",
+  "rendered": "2026-12-05T20:34:14Z",
+  "trigger": "harbour",
+  "when": {
+    "minPlayMinutes": 35.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "infinity-see-lighthouse-01",
+  "text": "The beam turns and turns. It was turning long before I came, and it will turn long after I have gone.",
+  "duration": 9.05,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.68,
+      "text": "The beam turns and turns."
+    },
+    {
+      "t": 4.28,
+      "e": 9.05,
+      "text": "It was turning long before I came, and it will turn long after I have gone."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The beam turns and turns. It was turning long before I came, and it will turn long after I have gone.",
+  "rendered": "2026-12-05T20:32:07Z",
+  "trigger": "see-lighthouse",
+  "when": {
+    "night": true,
+    "after": [
+      "see-lighthouse-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

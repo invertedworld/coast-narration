@@ -1,0 +1,30 @@
+{
+  "id": "infinity-night-03",
+  "text": "I have walked through so many nights now. I think it is always the same night, waiting for me a little further on.",
+  "duration": 7.92,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.56,
+      "text": "I have walked through so many nights now."
+    },
+    {
+      "t": 4.16,
+      "e": 7.92,
+      "text": "I think it is always the same night, waiting for me a little further on."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I have walked through so many nights now. I think it is always the same night, waiting for me a little further on.",
+  "rendered": "2026-12-05T20:32:31Z",
+  "trigger": "night",
+  "when": {
+    "minPlayMinutes": 75.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

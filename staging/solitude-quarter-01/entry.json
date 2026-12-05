@@ -1,0 +1,30 @@
+{
+  "id": "solitude-quarter-01",
+  "text": "Every window along this street is lit, and behind none of them is anyone expecting me.",
+  "duration": 4.64,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 2.46,
+      "text": "Every window along this street is lit,"
+    },
+    {
+      "t": 2.46,
+      "e": 4.66,
+      "text": "and behind none of them is anyone expecting me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Every window along this street is lit, and behind none of them is anyone expecting me.",
+  "rendered": "2026-12-05T20:31:38Z",
+  "trigger": "quarter",
+  "when": {
+    "night": true
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

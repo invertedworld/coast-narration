@@ -1,0 +1,33 @@
+{
+  "id": "sail-01",
+  "text": "The tiller trembles in my hand. The wind seems to know where it is going, even if I do not.",
+  "duration": 7.5,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.0,
+      "text": "The tiller trembles in my hand."
+    },
+    {
+      "t": 3.6,
+      "e": 7.5,
+      "text": "The wind seems to know where it is going, even if I do not."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The tiller trembles in my hand. The wind seems to know where it is going, even if I do not.",
+  "rendered": "2026-12-05T20:31:33Z",
+  "trigger": "sail",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 5.0
+    }
+  ],
+  "note": "Placeholder."
+}

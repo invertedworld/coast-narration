@@ -1,0 +1,33 @@
+{
+  "id": "time-dinghy-01",
+  "text": "The afternoon is sliding into evening. Out here there is nothing to mark the hours but the colour of the water.",
+  "duration": 9.78,
+  "cues": [
+    {
+      "t": 0.12,
+      "e": 2.9,
+      "text": "The afternoon is sliding into evening."
+    },
+    {
+      "t": 4.5,
+      "e": 8.68,
+      "text": "Out here there is nothing to mark the hours but the colour of the water."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The afternoon is sliding into evening. Out here there is nothing to mark the hours but the colour of the water.",
+  "rendered": "2026-12-05T20:33:07Z",
+  "trigger": "dinghy",
+  "when": {
+    "hours": [
+      17.0,
+      20.0
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

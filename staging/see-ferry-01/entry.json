@@ -1,0 +1,28 @@
+{
+  "id": "see-ferry-01",
+  "text": "A ferry moves across the bay, small and unhurried, as though the islands were expecting it.",
+  "duration": 5.76,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.01,
+      "text": "A ferry moves across the bay,"
+    },
+    {
+      "t": 2.01,
+      "e": 5.76,
+      "text": "small and unhurried, as though the islands were expecting it."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] A ferry moves across the bay, small and unhurried, as though the islands were expecting it.",
+  "rendered": "2026-12-05T20:31:20Z",
+  "trigger": "see-ferry",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

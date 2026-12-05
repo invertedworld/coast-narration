@@ -1,0 +1,38 @@
+{
+  "id": "infinity-see-lighthouse-02",
+  "text": "Each lighthouse I see becomes a place I must reach. I reach it, and from there I see the light of the next.",
+  "duration": 7.64,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.04,
+      "text": "Each lighthouse I see becomes a place I must reach."
+    },
+    {
+      "t": 4.64,
+      "e": 7.64,
+      "text": "I reach it, and from there I see the light of the next."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Each lighthouse I see becomes a place I must reach. I reach it, and from there I see the light of the next.",
+  "rendered": "2026-12-05T20:32:44Z",
+  "trigger": "see-lighthouse",
+  "when": {
+    "night": true,
+    "after": [
+      "infinity-see-lighthouse-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Unease: a search without end."
+}

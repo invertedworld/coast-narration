@@ -1,0 +1,33 @@
+{
+  "id": "infinity-piazza-01",
+  "text": "I am sure I have stood in this square before, or in one exactly like it. Perhaps there are a thousand such squares, and I have stood in all of them.",
+  "duration": 10.51,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 4.92,
+      "text": "I am sure I have stood in this square before, or in one exactly like it."
+    },
+    {
+      "t": 6.52,
+      "e": 10.51,
+      "text": "Perhaps there are a thousand such squares, and I have stood in all of them."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I am sure I have stood in this square before, or in one exactly like it. Perhaps there are a thousand such squares, and I have stood in all of them.",
+  "rendered": "2026-12-05T20:32:10Z",
+  "trigger": "piazza",
+  "when": {
+    "minPlayMinutes": 40.0,
+    "after": [
+      "piazza-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

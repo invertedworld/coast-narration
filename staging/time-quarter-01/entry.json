@@ -1,0 +1,30 @@
+{
+  "id": "time-quarter-01",
+  "text": "The plaster flakes from the walls in layers, yellow over pink over blue. Each colour was once someone's idea of the future.",
+  "duration": 10.06,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 5.67,
+      "text": "The plaster flakes from the walls in layers, yellow over pink over blue."
+    },
+    {
+      "t": 7.27,
+      "e": 10.09,
+      "text": "Each colour was once someone's idea of the future."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The plaster flakes from the walls in layers, yellow over pink over blue. Each colour was once someone's idea of the future.",
+  "rendered": "2026-12-05T20:32:50Z",
+  "trigger": "quarter",
+  "when": {
+    "night": false
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

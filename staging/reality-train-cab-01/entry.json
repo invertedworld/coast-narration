@@ -1,0 +1,28 @@
+{
+  "id": "reality-train-cab-01",
+  "text": "I stand at the controls, though I could not say how this engine works. My hands go to the levers as if somebody else had learned the way for me.",
+  "duration": 10.77,
+  "cues": [
+    {
+      "t": 0.23,
+      "e": 4.8,
+      "text": "I stand at the controls, though I could not say how this engine works."
+    },
+    {
+      "t": 6.4,
+      "e": 10.77,
+      "text": "My hands go to the levers as if somebody else had learned the way for me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I stand at the controls, though I could not say how this engine works. My hands go to the levers as if somebody else had learned the way for me.",
+  "rendered": "2026-12-05T20:34:19Z",
+  "trigger": "train-cab",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

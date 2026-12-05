@@ -1,0 +1,36 @@
+{
+  "id": "reality-isle-01",
+  "text": "I do not remember deciding to come here. The island seems to have been chosen for me, as a page is chosen in a book.",
+  "duration": 8.39,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.6,
+      "text": "I do not remember deciding to come here."
+    },
+    {
+      "t": 4.2,
+      "e": 8.39,
+      "text": "The island seems to have been chosen for me, as a page is chosen in a book."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I do not remember deciding to come here. The island seems to have been chosen for me, as a page is chosen in a book.",
+  "rendered": "2026-12-05T20:34:13Z",
+  "trigger": "isle",
+  "when": {
+    "minPlayMinutes": 20.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "moved",
+      "delay": 3.0
+    }
+  ],
+  "note": "Placeholder. Unease: an unseen hand directing him."
+}

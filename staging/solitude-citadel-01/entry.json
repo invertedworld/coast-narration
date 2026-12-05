@@ -1,0 +1,33 @@
+{
+  "id": "solitude-citadel-01",
+  "text": "The walls keep the night out, and keep me in. I walk the empty lanes and hear only my own steps.",
+  "duration": 9.26,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.88,
+      "text": "The walls keep the night out, and keep me in."
+    },
+    {
+      "t": 5.48,
+      "e": 9.26,
+      "text": "I walk the empty lanes and hear only my own steps."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The walls keep the night out, and keep me in. I walk the empty lanes and hear only my own steps.",
+  "rendered": "2026-12-05T20:31:58Z",
+  "trigger": "citadel",
+  "when": {
+    "night": true,
+    "after": [
+      "citadel-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

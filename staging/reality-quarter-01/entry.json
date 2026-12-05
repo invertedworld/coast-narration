@@ -1,0 +1,35 @@
+{
+  "id": "reality-quarter-01",
+  "text": "I turn a corner and the street goes on. I turn back and it is as it was. The world holds together, as though it knew I was watching.",
+  "duration": 11.84,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.4,
+      "text": "I turn a corner and the street goes on."
+    },
+    {
+      "t": 4.0,
+      "e": 6.56,
+      "text": "I turn back and it is as it was."
+    },
+    {
+      "t": 8.16,
+      "e": 11.84,
+      "text": "The world holds together, as though it knew I was watching."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I turn a corner and the street goes on. I turn back and it is as it was. The world holds together, as though it knew I was watching.",
+  "rendered": "2026-12-05T20:33:37Z",
+  "trigger": "quarter",
+  "when": {
+    "minPlayMinutes": 15.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

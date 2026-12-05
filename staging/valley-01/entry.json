@@ -1,0 +1,23 @@
+{
+  "id": "valley-01",
+  "text": "I find myself in a circular valley with steep walls on either side.",
+  "duration": 4.32,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 4.0,
+      "text": "I find myself in a circular valley with steep walls on either side."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I find myself in a circular valley with steep walls on either side.",
+  "rendered": "2026-12-05T20:31:09Z",
+  "trigger": "valley",
+  "when": {},
+  "priority": 5,
+  "once": true,
+  "note": "Your line."
+}

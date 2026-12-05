@@ -1,0 +1,30 @@
+{
+  "id": "time-train-coach-01",
+  "text": "The other passengers have tickets, and luggage, and places to be. I have only the clothes I stand in, and no memory of putting them on.",
+  "duration": 9.64,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.92,
+      "text": "The other passengers have tickets, and luggage, and places to be."
+    },
+    {
+      "t": 5.52,
+      "e": 9.64,
+      "text": "I have only the clothes I stand in, and no memory of putting them on."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The other passengers have tickets, and luggage, and places to be. I have only the clothes I stand in, and no memory of putting them on.",
+  "rendered": "2026-12-05T20:33:30Z",
+  "trigger": "train-coach",
+  "when": {
+    "minPlayMinutes": 35.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

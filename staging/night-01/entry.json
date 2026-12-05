@@ -1,0 +1,30 @@
+{
+  "id": "night-01",
+  "text": "Night has come down over the island. The windows are lit one by one, as slowly as a thought.",
+  "duration": 7.33,
+  "cues": [
+    {
+      "t": 0.3,
+      "e": 2.2,
+      "text": "Night has come down over the island."
+    },
+    {
+      "t": 3.8,
+      "e": 7.33,
+      "text": "The windows are lit one by one, as slowly as a thought."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Night has come down over the island. The windows are lit one by one, as slowly as a thought.",
+  "rendered": "2026-12-05T20:31:35Z",
+  "trigger": "night",
+  "when": {
+    "minPlayMinutes": 5.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

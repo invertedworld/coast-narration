@@ -1,0 +1,33 @@
+{
+  "id": "infinity-dinghy-01",
+  "text": "I could sail on for ever and never come to the end of the sea. Something in me already knows that, and keeps on sailing.",
+  "duration": 9.54,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 4.28,
+      "text": "I could sail on for ever and never come to the end of the sea."
+    },
+    {
+      "t": 5.88,
+      "e": 9.54,
+      "text": "Something in me already knows that, and keeps on sailing."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I could sail on for ever and never come to the end of the sea. Something in me already knows that, and keeps on sailing.",
+  "rendered": "2026-12-05T20:32:32Z",
+  "trigger": "dinghy",
+  "when": {
+    "minPlayMinutes": 30.0,
+    "after": [
+      "solitude-dinghy-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

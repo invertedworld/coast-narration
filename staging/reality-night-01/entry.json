@@ -1,0 +1,30 @@
+{
+  "id": "reality-night-01",
+  "text": "The stars are in the wrong places. Or I have forgotten where the right ones were.",
+  "duration": 5.89,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.0,
+      "text": "The stars are in the wrong places."
+    },
+    {
+      "t": 3.6,
+      "e": 5.89,
+      "text": "Or I have forgotten where the right ones were."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The stars are in the wrong places. Or I have forgotten where the right ones were.",
+  "rendered": "2026-12-05T20:33:42Z",
+  "trigger": "night",
+  "when": {
+    "minPlayMinutes": 45.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

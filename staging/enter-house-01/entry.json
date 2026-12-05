@@ -1,0 +1,33 @@
+{
+  "id": "enter-house-01",
+  "text": "The rooms are tidy and recently lived in. A cup stands on the table, still waiting for someone.",
+  "duration": 6.8,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.24,
+      "text": "The rooms are tidy and recently lived in."
+    },
+    {
+      "t": 3.84,
+      "e": 6.8,
+      "text": "A cup stands on the table, still waiting for someone."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The rooms are tidy and recently lived in. A cup stands on the table, still waiting for someone.",
+  "rendered": "2026-12-05T20:31:22Z",
+  "trigger": "enter-house",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder."
+}

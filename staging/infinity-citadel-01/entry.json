@@ -1,0 +1,38 @@
+{
+  "id": "infinity-citadel-01",
+  "text": "I climb to the highest street in the town, as if the answer might be kept at the top. There is only a view of more hills, and more walls.",
+  "duration": 12.13,
+  "cues": [
+    {
+      "t": 1.58,
+      "e": 4.37,
+      "text": "I climb to the highest street in the town,"
+    },
+    {
+      "t": 4.37,
+      "e": 6.32,
+      "text": "as if the answer might be kept at the top."
+    },
+    {
+      "t": 7.92,
+      "e": 12.13,
+      "text": "There is only a view of more hills, and more walls."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I climb to the highest street in the town, as if the answer might be kept at the top. There is only a view of more hills, and more walls.",
+  "rendered": "2026-12-05T20:32:29Z",
+  "trigger": "citadel",
+  "when": {
+    "minPlayMinutes": 40.0,
+    "after": [
+      "citadel-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

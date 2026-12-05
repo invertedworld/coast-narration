@@ -1,0 +1,38 @@
+{
+  "id": "solitude-church-inside-01",
+  "text": "I sit in the last pew. Whoever this place was built to answer, I have nothing yet to ask.",
+  "duration": 7.28,
+  "cues": [
+    {
+      "t": 0.16,
+      "e": 1.36,
+      "text": "I sit in the last pew."
+    },
+    {
+      "t": 2.96,
+      "e": 7.28,
+      "text": "Whoever this place was built to answer, I have nothing yet to ask."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I sit in the last pew. Whoever this place was built to answer, I have nothing yet to ask.",
+  "rendered": "2026-12-05T20:31:42Z",
+  "trigger": "church-inside",
+  "when": {
+    "after": [
+      "enter-church-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 3.0
+    }
+  ],
+  "note": "Placeholder."
+}

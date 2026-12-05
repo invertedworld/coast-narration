@@ -1,0 +1,36 @@
+{
+  "id": "piazza-01",
+  "text": "The square is warm with the afternoon. Somewhere a fountain is talking quietly to itself.",
+  "duration": 7.41,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 2.39,
+      "text": "The square is warm with the afternoon."
+    },
+    {
+      "t": 3.99,
+      "e": 7.44,
+      "text": "Somewhere a fountain is talking quietly to itself."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The square is warm with the afternoon. Somewhere a fountain is talking quietly to itself.",
+  "rendered": "2026-12-05T20:31:20Z",
+  "trigger": "piazza",
+  "when": {
+    "night": false
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 3.0
+    }
+  ],
+  "note": "Placeholder. Waits until the player stands still."
+}

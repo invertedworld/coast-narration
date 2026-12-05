@@ -1,0 +1,37 @@
+{
+  "id": "time-board-train-01",
+  "text": "The timetable on the platform lists stations I have never heard of, at hours that seem to come round again and again.",
+  "duration": 6.56,
+  "cues": [
+    {
+      "t": 0.18,
+      "e": 4.0,
+      "text": "The timetable on the platform lists stations I have never heard of,"
+    },
+    {
+      "t": 4.0,
+      "e": 6.58,
+      "text": "at hours that seem to come round again and again."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The timetable on the platform lists stations I have never heard of, at hours that seem to come round again and again.",
+  "rendered": "2026-12-05T20:33:06Z",
+  "trigger": "board-train",
+  "when": {
+    "after": [
+      "board-train-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 3.0
+    }
+  ],
+  "note": "Placeholder."
+}

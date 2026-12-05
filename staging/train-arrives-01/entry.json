@@ -1,0 +1,28 @@
+{
+  "id": "train-arrives-01",
+  "text": "As the train pulled into the small station, I wondered whether anyone would be waiting for me.",
+  "duration": 4.64,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.59,
+      "text": "As the train pulled into the small station,"
+    },
+    {
+      "t": 2.59,
+      "e": 4.67,
+      "text": "I wondered whether anyone would be waiting for me."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] As the train pulled into the small station, I wondered whether anyone would be waiting for me.",
+  "rendered": "2026-12-05T20:31:12Z",
+  "trigger": "train-arrives",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Your opening words; the rest is a placeholder."
+}

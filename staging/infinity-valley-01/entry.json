@@ -1,0 +1,38 @@
+{
+  "id": "infinity-valley-01",
+  "text": "The walls rise all around me like the sides of a bowl. I could walk in circles here for ever and never find a corner.",
+  "duration": 8.7,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 3.56,
+      "text": "The walls rise all around me like the sides of a bowl."
+    },
+    {
+      "t": 5.16,
+      "e": 8.7,
+      "text": "I could walk in circles here for ever and never find a corner."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The walls rise all around me like the sides of a bowl. I could walk in circles here for ever and never find a corner.",
+  "rendered": "2026-12-05T20:32:03Z",
+  "trigger": "valley",
+  "when": {
+    "after": [
+      "valley-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "still",
+      "for": 3.0
+    }
+  ],
+  "note": "Placeholder."
+}

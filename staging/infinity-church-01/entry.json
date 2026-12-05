@@ -1,0 +1,30 @@
+{
+  "id": "infinity-church-01",
+  "text": "There is a church in every village, and I go into each of them, as if one of them must be the right one.",
+  "duration": 5.92,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 2.28,
+      "text": "There is a church in every village,"
+    },
+    {
+      "t": 2.28,
+      "e": 5.92,
+      "text": "and I go into each of them, as if one of them must be the right one."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] There is a church in every village, and I go into each of them, as if one of them must be the right one.",
+  "rendered": "2026-12-05T20:32:40Z",
+  "trigger": "church",
+  "when": {
+    "minPlayMinutes": 45.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: a search without end."
+}

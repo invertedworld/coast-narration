@@ -1,0 +1,33 @@
+{
+  "id": "time-dawn-03",
+  "text": "Another day begins, and I begin with it, exactly as I began the last. I wonder how many times I have stood here and thought these same words.",
+  "duration": 11.32,
+  "cues": [
+    {
+      "t": 0.14,
+      "e": 5.94,
+      "text": "Another day begins, and I begin with it, exactly as I began the last."
+    },
+    {
+      "t": 7.54,
+      "e": 11.34,
+      "text": "I wonder how many times I have stood here and thought these same words."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Another day begins, and I begin with it, exactly as I began the last. I wonder how many times I have stood here and thought these same words.",
+  "rendered": "2026-12-05T20:33:15Z",
+  "trigger": "dawn",
+  "when": {
+    "minPlayMinutes": 120.0,
+    "after": [
+      "time-dawn-02"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder. Unease: lost memory."
+}

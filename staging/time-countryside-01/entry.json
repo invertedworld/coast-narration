@@ -1,0 +1,28 @@
+{
+  "id": "time-countryside-01",
+  "text": "These olive trees were old before the houses were built. They measure their lives in centuries, and their years in harvests.",
+  "duration": 8.48,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.11,
+      "text": "These olive trees were old before the houses were built."
+    },
+    {
+      "t": 4.71,
+      "e": 8.51,
+      "text": "They measure their lives in centuries, and their years in harvests."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] These olive trees were old before the houses were built. They measure their lives in centuries, and their years in harvests.",
+  "rendered": "2026-12-05T20:32:53Z",
+  "trigger": "countryside",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

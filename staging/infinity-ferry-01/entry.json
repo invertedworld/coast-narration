@@ -1,0 +1,30 @@
+{
+  "id": "infinity-ferry-01",
+  "text": "Island after island rises out of the haze. I begin to suspect the sea was never meant to end.",
+  "duration": 8.16,
+  "cues": [
+    {
+      "t": 0.49,
+      "e": 3.44,
+      "text": "Island after island rises out of the haze."
+    },
+    {
+      "t": 5.04,
+      "e": 8.16,
+      "text": "I begin to suspect the sea was never meant to end."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Island after island rises out of the haze. I begin to suspect the sea was never meant to end.",
+  "rendered": "2026-12-05T20:32:06Z",
+  "trigger": "ferry",
+  "when": {
+    "minPlayMinutes": 15.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

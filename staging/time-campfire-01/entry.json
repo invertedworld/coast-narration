@@ -1,0 +1,35 @@
+{
+  "id": "time-campfire-01",
+  "text": "People tell stories round a fire. I search for one of my own to tell, and there is not one I can reach.",
+  "duration": 7.48,
+  "cues": [
+    {
+      "t": 0.22,
+      "e": 2.24,
+      "text": "People tell stories round a fire."
+    },
+    {
+      "t": 3.84,
+      "e": 7.48,
+      "text": "I search for one of my own to tell, and there is not one I can reach."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] People tell stories round a fire. I search for one of my own to tell, and there is not one I can reach.",
+  "rendered": "2026-12-05T20:33:24Z",
+  "trigger": "campfire",
+  "when": {
+    "minPlayMinutes": 40.0
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 3.0
+    }
+  ],
+  "note": "Placeholder. Unease: lost memory."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "time-night-02",
+  "text": "The day has gone, and I cannot say where. I was here for all of it.",
+  "duration": 6.56,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.96,
+      "text": "The day has gone, and I cannot say where."
+    },
+    {
+      "t": 4.56,
+      "e": 6.56,
+      "text": "I was here for all of it."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The day has gone, and I cannot say where. I was here for all of it.",
+  "rendered": "2026-12-05T20:33:00Z",
+  "trigger": "night",
+  "when": {
+    "hours": [
+      20.0,
+      23.0
+    ],
+    "after": [
+      "night-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

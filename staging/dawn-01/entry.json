@@ -1,0 +1,30 @@
+{
+  "id": "dawn-01",
+  "text": "The sun lifts out of the sea. Another day, and still I do not know how I came here.",
+  "duration": 8.33,
+  "cues": [
+    {
+      "t": 0.15,
+      "e": 2.08,
+      "text": "The sun lifts out of the sea."
+    },
+    {
+      "t": 3.68,
+      "e": 8.01,
+      "text": "Another day, and still I do not know how I came here."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The sun lifts out of the sea. Another day, and still I do not know how I came here.",
+  "rendered": "2026-12-05T20:31:36Z",
+  "trigger": "dawn",
+  "when": {
+    "minPlayMinutes": 10.0
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

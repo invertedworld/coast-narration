@@ -1,0 +1,33 @@
+{
+  "id": "telescope-01",
+  "text": "I raised the telescope to my eye, and the far shore leapt towards me, every window and roof as clear as a drawing.",
+  "duration": 8.0,
+  "cues": [
+    {
+      "t": 0.16,
+      "e": 2.26,
+      "text": "I raised the telescope to my eye,"
+    },
+    {
+      "t": 2.26,
+      "e": 8.0,
+      "text": "and the far shore leapt towards me, every window and roof as clear as a drawing."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] I raised the telescope to my eye, and the far shore leapt towards me, every window and roof as clear as a drawing.",
+  "rendered": "2026-12-05T20:31:14Z",
+  "trigger": "telescope",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "delay": 1.0
+    }
+  ],
+  "note": "Your opening words; the rest is a placeholder."
+}

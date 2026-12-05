@@ -1,0 +1,38 @@
+{
+  "id": "citadel-01",
+  "text": "Inside the walls the streets close in, and the sound of the world outside seems to fall away.",
+  "duration": 5.28,
+  "cues": [
+    {
+      "t": 0.08,
+      "e": 2.61,
+      "text": "Inside the walls the streets close in,"
+    },
+    {
+      "t": 2.61,
+      "e": 5.31,
+      "text": "and the sound of the world outside seems to fall away."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] Inside the walls the streets close in, and the sound of the world outside seems to fall away.",
+  "rendered": "2026-12-05T20:31:09Z",
+  "trigger": "citadel",
+  "when": {
+    "after": [
+      "see-citadel-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "wait": [
+    {
+      "until": "moved",
+      "delay": 2.0
+    }
+  ],
+  "note": "Placeholder. Follows the first sight of the wall."
+}

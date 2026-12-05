@@ -1,0 +1,28 @@
+{
+  "id": "solitude-train-coach-01",
+  "text": "The other passengers look out of their windows and I look out of mine. We travel together, each of us alone.",
+  "duration": 8.0,
+  "cues": [
+    {
+      "t": 0.12,
+      "e": 3.78,
+      "text": "The other passengers look out of their windows and I look out of mine."
+    },
+    {
+      "t": 5.38,
+      "e": 8.02,
+      "text": "We travel together, each of us alone."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The other passengers look out of their windows and I look out of mine. We travel together, each of us alone.",
+  "rendered": "2026-12-05T20:31:43Z",
+  "trigger": "train-coach",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

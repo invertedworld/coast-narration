@@ -1,0 +1,33 @@
+{
+  "id": "infinity-night-01",
+  "text": "So many stars. Under each of them, perhaps, an island, and someone on its shore looking up.",
+  "duration": 8.86,
+  "cues": [
+    {
+      "t": 0.44,
+      "e": 2.44,
+      "text": "So many stars."
+    },
+    {
+      "t": 4.04,
+      "e": 8.86,
+      "text": "Under each of them, perhaps, an island, and someone on its shore looking up."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] So many stars. Under each of them, perhaps, an island, and someone on its shore looking up.",
+  "rendered": "2026-12-05T20:32:01Z",
+  "trigger": "night",
+  "when": {
+    "minPlayMinutes": 15.0,
+    "after": [
+      "night-01"
+    ]
+  },
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "solitude-countryside-01",
+  "text": "The olive trees have stood here for centuries without company. I suppose I can manage an afternoon.",
+  "duration": 7.46,
+  "cues": [
+    {
+      "t": 0.05,
+      "e": 3.35,
+      "text": "The olive trees have stood here for centuries without company."
+    },
+    {
+      "t": 4.95,
+      "e": 7.49,
+      "text": "I suppose I can manage an afternoon."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The olive trees have stood here for centuries without company. I suppose I can manage an afternoon.",
+  "rendered": "2026-12-05T20:31:50Z",
+  "trigger": "countryside",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}

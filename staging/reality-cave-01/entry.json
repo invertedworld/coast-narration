@@ -1,0 +1,28 @@
+{
+  "id": "reality-cave-01",
+  "text": "The sea's light trembles on the roof of the cave. For a moment the rock looks as thin as paper, and I hold my breath.",
+  "duration": 8.94,
+  "cues": [
+    {
+      "t": 0.07,
+      "e": 3.2,
+      "text": "The sea's light trembles on the roof of the cave."
+    },
+    {
+      "t": 4.8,
+      "e": 8.94,
+      "text": "For a moment the rock looks as thin as paper, and I hold my breath."
+    }
+  ],
+  "voice": "fjnwTZkKtQOJaYzGLa6n",
+  "model": "eleven_v3",
+  "settings": {},
+  "pause": 1.6,
+  "script": "[storytelling] [reflective] The sea's light trembles on the roof of the cave. For a moment the rock looks as thin as paper, and I hold my breath.",
+  "rendered": "2026-12-05T20:33:51Z",
+  "trigger": "cave",
+  "when": {},
+  "priority": 0,
+  "once": true,
+  "note": "Placeholder."
+}
